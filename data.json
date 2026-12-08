@@ -102,6 +102,29 @@
       "imgs": [
         "assets/project/OCEANIX.png"
       ]
+    },
+
+ {
+      "id": 8,
+      "title": "Infografis Digital Health Revolution",
+      "cat": "Infografis",
+      "desc": "",
+      "tags": "",
+      "link": "https://drive.google.com/file/d/1IgvTXM7vEbUCgQYEukC5kBVwkEgYKDcf/view?usp=drive_link",
+      "imgs": [
+        "assets/project/Digital-Health-Revolution.png"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Infografis Smart Learning",
+      "cat": "Infografis",
+      "desc": "",
+      "tags": "",
+      "link": "https://drive.google.com/file/d/1IgvTXM7vEbUCgQYEukC5kBVwkEgYKDcf/view?usp=drive_link",
+      "imgs": [
+        "assets/project/Smart-Learning.png"
+      ]
     }
   ],
   "kerja": [
