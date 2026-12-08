@@ -20,15 +20,15 @@
   },
   "projects": [
     {
-      "id": 1,
+     "id": 1,
       "title": "Aplikasi BestSupply",
       "cat": "UI / UX",
-      "desc": "Aplikasi marketplace B2B (Business-to-Business)  untuk jual beli bahan pangan antara petani, nelayan, peternak, dan UMKM",
-      "tags": "BestSupply merupakan platform digital yang menghubungkan petani, nelayan, dan peternak dengan UMKM melalui marketplace, pemesanan, pembayaran, dan tracking pengiriman untuk menciptakan distribusi pangan yang lebih efisien, transparan, dan terjangkau.",
+      "desc": "Aplikasi marketplace B2B (Business-to-Business) yang menghubungkan petani, nelayan, dan peternak dengan UMKM untuk jual beli bahan pangan.",
+      "tags": "Marketplace B2B, Rantai Pasok Pangan, Manajemen Produk, Pemesanan Digital, Pembayaran Digital, Tracking Pengiriman",
       "link": "https://www.figma.com/proto/OAKqxpN7qHfaJKkssJZfJL/Ayo-Gmeet?node-id=2-11353&p=f&t=xun27hjVSGMOvhCQ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A11353&show-proto-sidebar=1",
       "detail": "",
-     "imgs": [
-        "assets/project/BestSupply.png"]  
+      "imgs": [
+        "assets/project/BestSupply.png"]
     },
     {
       "id": 2,
