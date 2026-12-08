@@ -82,21 +82,31 @@
       "imgs": []
     }
   ],
-  "org": [
-    {
-      "id": 1,
-      "title": "Panitia ACTION – Sie Kesekretariatan",
-      "place": "Himpunan Mahasiswa Sains Data Universitas Negeri Surabaya",
-      "period": "2023",
-      "desc": "Terlibat dalam penyelenggaraan kompetisi Data Science tingkat nasional yang mencakup Data Mining, Infografis, dan UI/UX. Bertanggung jawab mengelola administrasi, surat-menyurat, serta dokumen kepanitiaan, sekaligus mendukung operasional acara yang diikuti sekitar 50 tim atau 150 peserta dari berbagai daerah di Indonesia.",
-      "logo": "",
-      "imgs": [
-        "assets/pengalaman organisasi/Sertikat Panitia Action.jpg",
-        "assets/pengalaman organisasi/dokumentasi_action (2).JPG",
-        "assets/pengalaman organisasi/dokumentasi_action (1).JPG"
-      ]
-    }
-  ],
+
+
+  "org": 
+  [{
+    "id": 1,
+    "title": "Anggota Volunteer Aktif Divisi Equipment",
+    "place": "Yayasan Swayanaka Regional Surabaya",
+    "period": "Sekarang",
+    "desc": "Mendukung penyelenggaraan kegiatan sosial bagi anak-anak penderita kanker, anak disabilitas, dan anak kurang mampu melalui penyediaan serta penataan perlengkapan, sekaligus terlibat dalam program Peduli Pendidikan Swayanaka dengan mengajar anak-anak kurang mampu di Makam Rangkah Surabaya setiap hari Jumat.",
+    "logo": "assets/pengalaman volunteer/logo_swayanaka.jpg",
+    "imgs": [
+     
+    ]},
+  {"id": 2,
+    "title": "Panitia ACTION – Sie Kesekretariatan",
+    "place": "Himpunan Mahasiswa Sains Data Universitas Negeri Surabaya",
+    "period": "2025",
+    "desc": "Terlibat dalam penyelenggaraan kompetisi Data Science tingkat nasional yang mencakup Data Mining, Infografis, dan UI/UX. Bertanggung jawab mengelola administrasi, surat-menyurat, serta dokumen kepanitiaan, sekaligus mendukung operasional acara yang diikuti sekitar 50 tim atau 150 peserta dari berbagai daerah di Indonesia.",
+    "logo": "",
+    "imgs": [
+      "assets/pengalaman organisasi/Sertikat Panitia Action.jpg",
+      "assets/pengalaman organisasi/dokumentasi_action (2).JPG",
+      "assets/pengalaman organisasi/dokumentasi_action (1).JPG"
+    ]}],
+  
   "vol": [
     {
       "id": 1796719579670,
