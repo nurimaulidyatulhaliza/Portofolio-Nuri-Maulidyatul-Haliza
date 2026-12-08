@@ -36,10 +36,10 @@ section>.wrap{position:relative;z-index:1}
 nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:center;height:66px}
 .logo{font-weight:800;font-size:1.15rem;text-decoration:none;color:var(--navy)}
-.menu{display:flex;gap:22px;list-style:none;padding:0}.menu a{text-decoration:none;font-size:.88rem;font-weight:500;color:var(--mut);padding:6px 0;border-bottom:2px solid transparent}
+.menu{display:flex;gap:18px;list-style:none;padding:0}.menu a{text-decoration:none;font-size:.86rem;font-weight:500;color:var(--mut);padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap}
 .menu a:hover{color:var(--navy);border-color:var(--acc)}
 #burger{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--navy)}
-@media(max-width:900px){nav .wrap{justify-content:flex-end}#burger{display:block}.menu{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 22px 16px}.menu.open{display:flex}.menu a{display:block;padding:12px 0}}
+@media(max-width:980px){nav .wrap{justify-content:flex-end}#burger{display:block}.menu{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 22px 16px}.menu.open{display:flex}.menu a{display:block;padding:12px 0}}
 /* hero */
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;min-height:calc(100vh - 66px);padding:50px 0}
 .hero h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.08;font-weight:800;letter-spacing:-.03em;margin:6px 0 18px}
@@ -116,7 +116,7 @@ body.admin #bar{display:flex}body.admin{padding-bottom:70px}
 <body>
 <nav><div class="wrap"><button id="burger" aria-label="Menu">☰</button>
 <ul class="menu" id="menu">
-<li><a href="#beranda">Beranda</a></li><li><a href="#tentang">Tentang Saya</a></li><li><a href="#project">Project</a></li><li><a href="#pendidikan">Pendidikan</a></li><li><a href="#magang">Pengalaman Magang</a></li><li><a href="#organisasi">Pengalaman Organisasi</a></li><li><a href="#volunteer">Pengalaman Volunteer</a></li><li><a href="#kontak">Kontak</a></li></ul></div></nav>
+<li><a href="#beranda">Beranda</a></li><li><a href="#tentang">Tentang Saya</a></li><li><a href="#project">Project</a></li><li><a href="#pendidikan">Pendidikan</a></li><li><a href="#magang">Pengalaman Magang</a></li><li><a href="#organisasi">Pengalaman Organisasi</a></li><li><a href="#volunteer">Pengalaman Volunteer</a></li><li><a href="#prestasi">Prestasi</a></li><li><a href="#kontak">Kontak</a></li></ul></div></nav>
 
 <section id="beranda" style="padding:0"><div class="wrap hero">
 <div><p class="mut" id="hi"></p><h1 id="hName"></h1><span class="role" id="hRole"></span><p class="d" id="hDesc"></p><a href="#kontak" class="btn">Hubungi Saya</a></div>
@@ -133,8 +133,9 @@ body.admin #bar{display:flex}body.admin{padding-bottom:70px}
 <section id="magang"><div class="wrap"><h2>Pengalaman Magang</h2><p class="mut sub">Pengalaman magang dan praktik kerja yang pernah saya jalani.</p><div class="tl" id="mag"></div></div></section>
 <section id="organisasi" class="dark"><div class="wrap"><h2>Pengalaman Organisasi</h2><p class="mut sub">Peran dan kontribusi saya di organisasi.</p><div class="tl" id="org"></div></div></section>
 <section id="volunteer"><div class="wrap"><h2>Pengalaman Volunteer</h2><p class="mut sub">Kegiatan sukarela yang pernah saya ikuti.</p><div class="tl" id="vol"></div></div></section>
+<section id="prestasi" class="dark"><div class="wrap"><h2>Prestasi</h2><p class="mut sub">Penghargaan, pencapaian, dan kompetisi yang pernah saya raih.</p><div class="tl" id="prestasi"></div></div></section>
 
-<section id="kontak" class="dark"><div class="wrap"><h2>Kontak</h2><p class="mut sub">Punya proyek atau ingin berkolaborasi? Kirim pesan kapan saja.</p>
+<section id="kontak"><div class="wrap"><h2>Kontak</h2><p class="mut sub">Punya proyek atau ingin berkolaborasi? Kirim pesan kapan saja.</p>
 <div class="cbox"><div><div class="mut">Email</div><div class="mail" id="mail"></div>
 <div class="row"><button class="btn" id="copy">Salin Email</button><a class="btn out" id="mailto">Kirim Email</a></div></div>
 <div class="soc" id="soc"></div></div></div></section>
@@ -147,9 +148,9 @@ body.admin #bar{display:flex}body.admin{padding-bottom:70px}
 <script>
 /* ==========================================================
    DATA AWAL — isi/ubah di sini ATAU lewat mode Admin di website.
-   1. Buka index.html di laptop -> klik "Admin" di footer bawah -> buat kata sandi.
-   2. Salin kode hash SHA-256 yang muncul, lalu tempel ke ADMIN_HASH di bawah.
-   3. Upload index.html ke GitHub Pages.
+1. Buka index.html di laptop -> klik "Admin" di footer bawah -> buat kata sandi.
+2. Salin kode hash SHA-256 yang muncul, lalu tempel ke ADMIN_HASH di bawah.
+3. Upload index.html ke GitHub Pages.
    ========================================================== */
 const ADMIN_HASH = ""; // tempel hash kata sandi di sini sebelum upload ke GitHub Pages
 const DEFAULT = {
@@ -164,7 +165,8 @@ const DEFAULT = {
  mag:[{id:1,title:"Magang UI/UX Designer",place:"Nama Perusahaan",period:"Jun – Agu 2023",logo:"",imgs:[],desc:"Merancang wireframe dan prototipe fitur baru bersama tim produk."}],
  edu:[{id:1,title:"S1 Teknik Informatika",place:"Nama Universitas",period:"2020 – 2024",logo:"",imgs:[],desc:"IPK 3.80. Fokus pada pengembangan web."}],
  org:[{id:1,title:"Ketua Divisi Teknologi",place:"Nama Organisasi",period:"2022 – 2023",logo:"",imgs:[],desc:"Memimpin tim 8 orang membangun website organisasi."}],
- vol:[{id:1,title:"Relawan Pengajar",place:"Nama Komunitas",period:"2023",logo:"",imgs:[],desc:"Mengajar dasar komputer untuk anak-anak sekolah dasar."}]
+ vol:[{id:1,title:"Relawan Pengajar",place:"Nama Komunitas",period:"2023",logo:"",imgs:[],desc:"Mengajar dasar komputer untuk anak-anak sekolah dasar."}],
+ prestasi:[{id:1,title:"Juara 2 Lomba Infografis Nasional",place:"Nama Penyelenggara",period:"2026",logo:"",imgs:[],desc:"Meraih penghargaan tingkat nasional dalam kompetisi desain dan visualisasi data."}]
 };
 
 const $=s=>document.querySelector(s);
@@ -199,7 +201,7 @@ function tlHtml(key){const a=D[key];if(!a.length)return'<p class="empty">Belum a
   return`<article><div class="tl-head">${x.logo?`<img class="tl-logo" src="${esc(x.logo)}" alt="Logo ${esc(x.place)}">`:''}<div><h3>${esc(x.title)}</h3><div class="p">${esc(x.place)} &nbsp;|&nbsp; ${esc(x.period)}</div></div></div><p class="mut">${esc(x.desc)}</p>${gal}
   <div class="ed"><button onclick="editTl('${key}',${i})">Ubah</button><button class="x" onclick="del('${key}',${i})">Hapus</button></div></article>`}).join('')}
 
-function render(){const p=D.profile;['projects','edu','mag','org','vol'].forEach(k=>D[k]=D[k]||[]);
+function render(){const p=D.profile;['projects','edu','mag','org','vol','prestasi'].forEach(k=>D[k]=D[k]||[]);
  document.title='Portofolio – '+p.name;
  $('#hi').textContent='Halo, saya';$('#hName').textContent=p.name;$('#hRole').textContent=p.role;
  $('#hDesc').innerHTML=esc(p.desc).replace(/\n/g,'<br>');$('#hPhoto').src=p.photo||phPhoto;
@@ -211,7 +213,7 @@ function render(){const p=D.profile;['projects','edu','mag','org','vol'].forEach
  $('#grid').innerHTML=ps.length?ps.map(({x,i})=>{const imgs=getImgs(x);return`<div class="card"><div class="card-cov"><img src="${esc(imgs[0])||ph(x.title,cols[i%4])}" alt="${esc(x.title)}" loading="lazy">${imgs.length>1?`<span class="cnt-badge">${imgs.length} Foto</span>`:''}</div><div class="b"><h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p><div class="tags">${list(x.tags).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
  <div><button class="btn sm" onclick="detail(${i})">Lihat Detail / Demo</button></div>
  <div class="ed"><button onclick="editProj(${i})">Ubah</button><button class="x" onclick="del('projects',${i})">Hapus</button></div></div></div>`}).join(''):'<p class="empty">Belum ada project di kategori ini.</p>';
- ['edu','mag','org','vol'].forEach(k=>$('#'+k).innerHTML=tlHtml(k));
+ ['edu','mag','org','vol','prestasi'].forEach(k=>$('#'+k).innerHTML=tlHtml(k));
  $('#mail').textContent=p.email;$('#mailto').href='mailto:'+p.email;
  const waD=String(p.wa||'').replace(/\D/g,'');
  const s=[[ICON.li,norm('li',p.linkedin),'LinkedIn',p.linkedinLabel||handle(p.linkedin)],[ICON.gh,norm('gh',p.github),'GitHub',p.githubLabel||handle(p.github)],[ICON.ig,norm('ig',p.instagram),'Instagram',p.instagramLabel||'@'+handle(p.instagram)],[ICON.wa,waD&&'https://wa.me/'+waD,'WhatsApp',p.waLabel||'+'+waD]];
@@ -262,7 +264,7 @@ $('#login').onclick=()=>{if(A)return;if(!ADMIN_HASH&&!LOCAL){toast('Admin dikunc
   else{if(v.length<6||v!==$('#pw2').value){toast('Min. 6 karakter & harus sama');return}const hh=await sha(v);lsSet('pf_hash',hh);enter();showHash(hh);return}
   closeM();enter()}};
 function enter(){A=true;document.body.classList.add('admin');
- $('#bar').innerHTML=`<button class="btn sm" onclick="editProfile()">Edit Profil</button><button class="btn sm" onclick="editProj()">+ Project</button><button class="btn sm" onclick="editTl('edu')">+ Pendidikan</button><button class="btn sm" onclick="editTl('mag')">+ Magang</button><button class="btn sm" onclick="editTl('org')">+ Organisasi</button><button class="btn sm" onclick="editTl('vol')">+ Volunteer</button>${!ADMIN_HASH&&lsGet('pf_hash')?`<button class="btn sm out" onclick="showHash(lsGet('pf_hash'))">Salin Hash</button>`:''}<button class="btn sm out" onclick="exportJ()">Ekspor data.json</button><button class="btn sm out" onclick="$('#imp').click()">Impor</button><button class="btn sm out" onclick="resetD()">Reset</button><button class="btn sm out" onclick="location.reload()">Keluar</button><input type="file" id="imp" accept=".json" hidden onchange="importJ(this)">`;toast('Mode admin aktif')}
+ $('#bar').innerHTML=`<button class="btn sm" onclick="editProfile()">Edit Profil</button><button class="btn sm" onclick="editProj()">+ Project</button><button class="btn sm" onclick="editTl('edu')">+ Pendidikan</button><button class="btn sm" onclick="editTl('mag')">+ Magang</button><button class="btn sm" onclick="editTl('org')">+ Organisasi</button><button class="btn sm" onclick="editTl('vol')">+ Volunteer</button><button class="btn sm" onclick="editTl('prestasi')">+ Prestasi</button>${!ADMIN_HASH&&lsGet('pf_hash')?`<button class="btn sm out" onclick="showHash(lsGet('pf_hash'))">Salin Hash</button>`:''}<button class="btn sm out" onclick="exportJ()">Ekspor data.json</button><button class="btn sm out" onclick="$('#imp').click()">Impor</button><button class="btn sm out" onclick="resetD()">Reset</button><button class="btn sm out" onclick="location.reload()">Keluar</button><input type="file" id="imp" accept=".json" hidden onchange="importJ(this)">`;toast('Mode admin aktif')}
 
 /* kompres gambar & multi-gambar */
 function compress(file,maxDim,keepPng){return new Promise(res=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,maxDim/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);const isPng=keepPng&&/png|webp/i.test(file.type);res(isPng?c.toDataURL('image/png'):c.toDataURL('image/jpeg',.78))};im.src=r.result};r.readAsDataURL(file)})}
@@ -283,9 +285,9 @@ function clrLogo(btn){const txt=btn.parentElement.querySelector('[name="logo"]')
 function field(f,v){const val=esc(v??'');
  if(f.t==='sel'){const o=[...CATS];if(v&&!o.includes(v))o.push(v);return`<label>${f.l}</label><select name="${f.k}">${o.map(c=>`<option ${c===v?'selected':''}>${esc(c)}</option>`).join('')}</select>`}
  if(f.t==='area')return`<label>${f.l}</label><textarea name="${f.k}">${val}</textarea>`;
- if(f.t==='img')return`<label>${f.l} (URL / path, atau unggah file)</label><input name="${f.k}" value="${val}" placeholder="img/foto.jpg atau https://..."><input type="file" accept="image/*" onchange="up(this)" style="margin-top:6px">`;
- if(f.t==='logo')return`<label>${f.l}</label><div class="logorow"><img id="logoPrev" class="logoprev" src="${val||phLogo}" alt=""><div style="flex:1"><input name="logo" value="${val}" oninput="syncLogo(this)" placeholder="img/logo-brida.png atau unggah file"><div style="display:flex;gap:8px;align-items:center;margin-top:6px"><input type="file" accept="image/*" onchange="upLogo(this)" style="padding:6px"><button type="button" class="btn sm out" onclick="clrLogo(this)" style="flex:none">Hapus</button></div></div></div>`;
- if(f.t==='imgs')return`<label>${f.l} (bisa pilih banyak file sekaligus)</label><input type="file" accept="image/*" multiple onchange="upMulti(this)"><div class="urlrow"><input id="uImg" placeholder="Atau tempel path/URL gambar (mis. img/foto1.jpg)"><button type="button" onclick="addUrlImg()">+ Tambah</button></div><div class="mprev" id="mPrev"></div>`;
+ if(f.t==='img')return`<label>${f.l} (URL / path, atau unggah file)</label><input name="${f.k}" value="${val}" placeholder="assets/profile.jpg atau https://..."><input type="file" accept="image/*" onchange="up(this)" style="margin-top:6px">`;
+ if(f.t==='logo')return`<label>${f.l}</label><div class="logorow"><img id="logoPrev" class="logoprev" src="${val||phLogo}" alt=""><div style="flex:1"><input name="logo" value="${val}" oninput="syncLogo(this)" placeholder="assets/logo.png atau unggah file"><div style="display:flex;gap:8px;align-items:center;margin-top:6px"><input type="file" accept="image/*" onchange="upLogo(this)" style="padding:6px"><button type="button" class="btn sm out" onclick="clrLogo(this)" style="flex:none">Hapus</button></div></div></div>`;
+ if(f.t==='imgs')return`<label>${f.l} (bisa pilih banyak file sekaligus)</label><input type="file" accept="image/*" multiple onchange="upMulti(this)"><div class="urlrow"><input id="uImg" placeholder="Atau tempel path/URL gambar (mis. assets/foto1.jpg)"><button type="button" onclick="addUrlImg()">+ Tambah</button></div><div class="mprev" id="mPrev"></div>`;
  return`<label>${f.l}</label><input name="${f.k}" value="${val}">`}
 
 async function up(inp){const f=inp.files[0];if(!f)return;inp.previousElementSibling.value=await compress(f,900,false);toast('Gambar dimuat')}
@@ -297,7 +299,7 @@ function form(title,fs,vals,cb){tmpImgs=[...getImgs(vals)];
 
 function editProfile(){form('Edit Profil',[{k:'name',l:'Nama lengkap'},{k:'role',l:'Role / jabatan'},{k:'desc',l:'Deskripsi singkat',t:'area'},{k:'photo',l:'Foto profil',t:'img'},{k:'about',l:'Tentang saya',t:'area'},{k:'skills',l:'Keahlian (pisahkan koma)'},{k:'cv',l:'Link / path CV (mis. cv.pdf)'},{k:'email',l:'Email'},{k:'wa',l:'Nomor WhatsApp (628xxx)'},{k:'linkedin',l:'Link LinkedIn (URL atau username)'},{k:'linkedinLabel',l:'Nama yang tampil di LinkedIn (opsional)'},{k:'github',l:'Link GitHub (URL atau username)'},{k:'githubLabel',l:'Nama yang tampil di GitHub (opsional)'},{k:'instagram',l:'Link Instagram (URL atau username)'},{k:'instagramLabel',l:'Nama yang tampil di Instagram (opsional)'},{k:'waLabel',l:'Teks nomor WhatsApp yang tampil (opsional)'}],D.profile,o=>Object.assign(D.profile,o))}
 function editProj(i){const n=i===undefined;form(n?'Tambah Project':'Ubah Project',[{k:'title',l:'Judul'},{k:'cat',l:'Kategori',t:'sel'},{k:'desc',l:'Deskripsi singkat',t:'area'},{k:'tags',l:'Teknologi (pisahkan koma)'},{k:'imgs',l:'Galeri Gambar Project (foto pertama jadi sampul)',t:'imgs'},{k:'link',l:'Link demo / repo'},{k:'detail',l:'Detail lengkap (tampil di pop-up)',t:'area'}],n?{}:D.projects[i],o=>{if(n)D.projects.unshift({id:Date.now(),...o});else Object.assign(D.projects[i],o)})}
-function editTl(k,i){const n=i===undefined;form(n?'Tambah Data':'Ubah Data',[{k:'title',l:'Judul / jabatan / jurusan'},{k:'place',l:'Institusi / organisasi'},{k:'logo',l:'Logo Institusi / Organisasi (opsional, bulat kecil)',t:'logo'},{k:'period',l:'Periode (mis. Juli – Agustus 2026)'},{k:'desc',l:'Deskripsi',t:'area'},{k:'imgs',l:'Foto Dokumentasi / Kegiatan',t:'imgs'}],n?{}:D[k][i],o=>{if(n)D[k].unshift({id:Date.now(),...o});else Object.assign(D[k][i],o)})}
+function editTl(k,i){const n=i===undefined,p=k==='prestasi';form(n?'Tambah Data':'Ubah Data',[{k:'title',l:p?'Nama prestasi / penghargaan':'Judul / jabatan / jurusan'},{k:'place',l:p?'Penyelenggara / institusi':'Institusi / organisasi'},{k:'logo',l:'Logo Institusi / Organisasi (opsional, bulat kecil)',t:'logo'},{k:'period',l:p?'Tahun / periode (mis. 2026)':'Periode (mis. Juli – Agustus 2026)'},{k:'desc',l:'Deskripsi',t:'area'},{k:'imgs',l:p?'Foto Sertifikat / Dokumentasi':'Foto Dokumentasi / Kegiatan',t:'imgs'}],n?{}:D[k][i],o=>{if(n)D[k].unshift({id:Date.now(),...o});else Object.assign(D[k][i],o)})}
 function del(k,i){if(confirm('Hapus item ini?')){D[k].splice(i,1);save()}}
 function exportJ(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,2)],{type:'application/json'}));a.download='data.json';a.click();toast('data.json diunduh')}
 function importJ(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{D=JSON.parse(r.result);save()}catch(e){toast('File JSON tidak valid')}};r.readAsText(f)}
@@ -310,4 +312,4 @@ function resetD(){if(confirm('Hapus semua perubahan di browser ini dan kembali k
  render();chk()})();
 </script>
 </body>
-</html>
+</html> 
