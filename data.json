@@ -3,8 +3,8 @@
   "profile": {
     "name": "Nuri Maulidyatul Haliza",
     "role": "Mahasiswa Semester 5",
-    "desc": "haloooooooooo akuuuuuuuuuu lizaaaaaaa",
-    "about": "Mahasiswa Semester 5 Program Studi Sains Data Universitas Negeri Surabaya yang memiliki ketertarikan pada kegiatan volunteer, kepanitiaan, dan pengembangan diri. Senang mencoba hal-hal baru dan memiliki Motto Hidup “Setidaknya saya pernah mencoba daripada tidak sama sekali, dari kegagalan itu saya bisa belajar lebih baik lagi” Memiliki pengalaman dalam koordinasi tim, administrasi kegiatan, komunikasi, serta pengelolaan kebutuhan acara melalui berbagai kegiatan organisasi dan volunteer. Terbiasa bekerja sama dalam tim, bertanggung jawab, adaptif, dan mampu mengelola waktu dengan baik.",
+    "desc": "Mahasiswa Sains Data yang tertarik pada Data Analysis, Data Visualization, dan UI/UX Design.",
+    "about": "Mahasiswa Semester 5 Program Studi Sains Data Universitas Negeri Surabaya yang memiliki ketertarikan pada bidang pengolahan data, analisis data, visualisasi data, desain UI/UX, serta kegiatan volunteer dan organisasi. Senang mencoba hal-hal baru dan memiliki motto hidup, “Setidaknya saya pernah mencoba daripada tidak sama sekali, dari kegagalan itu saya bisa belajar lebih baik lagi.” Memiliki pengalaman dalam koordinasi tim, administrasi kegiatan, komunikasi, serta pengelolaan kebutuhan acara melalui berbagai kegiatan organisasi dan volunteer. Terbiasa bekerja sama dalam tim, bertanggung jawab, adaptif, dan mampu mengelola waktu dengan baik.",
     "skills": "Microsoft Excel, Python, Pandas, Power BI, Tableau, Looker Studio, Figma, Canva, Google Colab, VS Code",
     "cv": "cv.pdf",
     "photo": "assets/foto_profile.jpg",
@@ -19,95 +19,115 @@
     "waLabel": ""
   },
   "projects": [
-  {
-    "id": 1,
-    "title": "Aplikasi BestSupply",
-    "cat": "UI / UX",
-    "desc": "Perancangan UI/UX aplikasi marketplace B2B (Business-to-Business) yang menghubungkan petani, nelayan, dan peternak dengan UMKM untuk jual beli bahan pangan.",
-    "tags": "Marketplace B2B, Rantai Pasok Pangan, Manajemen Produk, Pemesanan Digital, Pembayaran Digital, Tracking Pengiriman",
-    "link": "https://www.figma.com/proto/OAKqxpN7qHfaJKkssJZfJL/Ayo-Gmeet?node-id=2-11353&p=f&t=xun27hjVSGMOvhCQ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A11353&show-proto-sidebar=1",
-    "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama Teman 1 dan Teman 2 menggunakan Figma.",
-    "imgs": [
-      "assets/project/BestSupply.png"
-    ]
-  },
-  {
-    "id": 2,
-    "title": "Aplikasi EduCare",
-    "cat": "UI / UX",
-    "desc": "Perancangan UI/UX aplikasi donasi digital untuk menyalurkan bantuan uang dan barang pendidikan ke sekolah-sekolah di daerah 3T secara mudah dan transparan.",
-    "tags": "Donasi Digital, Pendidikan, Verifikasi Bantuan, Tracking Donasi, UI/UX Design",
-    "link": "https://www.figma.com/proto/HdhAzgnzsE5KzAVbOpmErK/UI-UX-UNSW?node-id=12-6&t=kJQf1OuaYnpGnAgH-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=413%3A353&show-proto-sidebar=1",
-    "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama Teman 1 dan Teman 2 menggunakan Figma.",
-    "imgs": [
-      "assets/project/EduCare.png"
-    ]
-  },
-  {
-    "id": 3,
-    "title": "ADIKARA",
-    "cat": "UI / UX",
-    "desc": "Perancangan UI/UX aplikasi edukasi budaya digital untuk membantu generasi muda mengenal dan melestarikan budaya lokal Indonesia melalui berbagai fitur interaktif.",
-    "tags": "Edukasi Budaya, Peta Budaya, Pagelaran Seni, Dongeng Tradisional, Pelestarian Budaya",
-    "link": "https://www.figma.com/proto/CrDviTwKMwIckPex6B226h/UNJ-ESSAY-%22ADIKAR%20A%22?node-id=19-371&p=f&t=3arBbMPDiVDVR78k-1&scaling=contain&content-sca%20ling=fixed&page-id=0%3A1&starting-point-node-id=18%3A34&show-proto-sidebar=1",
-    "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama Teman 1 dan Teman 2 menggunakan Figma.",
-    "imgs": [
-      "assets/project/ADIKARA.png"
-    ]
-  },
-  {
-    "id": 4,
-    "title": "CIVIC EDU",
-    "cat": "UI / UX",
-    "desc": "Perancangan UI/UX aplikasi pembelajaran digital Pendidikan Kewarganegaraan untuk membantu siswa memahami nilai-nilai Pancasila, hak dan kewajiban warga negara, serta pembentukan karakter.",
-    "tags": "Pendidikan Kewarganegaraan, Pancasila, Pembelajaran Interaktif, Edukasi Digital",
-    "link": "https://www.figma.com/proto/C73vovw6bBgqvElY1yuaIo/CIVIC?node-id=183-262&t=iPuyjCNCBOaeoJcz-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=197%3A235&show-proto-sidebar=1",
-    "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama Teman 1 dan Teman 2 menggunakan Figma.",
-    "imgs": [
-      "assets/project/CIVIC-EDU.png"
-    ]
-  },
-  {
-    "id": 5,
-    "title": "LUNG CARE",
-    "cat": "UI / UX",
-    "desc": "Perancangan UI/UX aplikasi kesehatan untuk memberikan edukasi kanker paru-paru, pemeriksaan risiko mandiri, dan layanan konsultasi dokter secara online.",
-    "tags": "Kesehatan Digital, Edukasi Kesehatan, Cek Risiko, Konsultasi Dokter, Deteksi Dini",
-    "link": "https://www.figma.com/proto/Xj01xmMUY3jTpG7DlBN6YV/CAMPUR?node-id=162-116&t=pfuObQ3Lk39nZJ2e-1&scaling=scale-down&content-scaling=fixed&page-id=37%3A393&starting-point-node-id=37%3A396&show-proto-sidebar=1",
-    "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama Teman 1 dan Teman 2 menggunakan Figma.",
-    "imgs": [
-      "assets/project/LUNG-CARE.png"
-    ]
-  },
-  {
-    "id": 6,
-    "title": "MY HEALTH",
-    "cat": "UI / UX",
-    "desc": "Perancangan UI/UX aplikasi layanan kesehatan digital yang menyediakan konsultasi dokter online, pengambilan nomor antrean fasilitas kesehatan, serta layanan pembelian obat.",
-    "tags": "Kesehatan Digital, Konsultasi Online, Antrean Rumah Sakit, Pembelian Obat, Layanan Medis",
-    "link": "https://www.figma.com/proto/1oKSJmMXoz67bX0x1IdLc1/MY-HEALTH?node-id=287-365&t=v4PDXN4Vn0xZ0xar-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=287%3A308",
-    "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama Teman 1 dan Teman 2 menggunakan Figma.",
-    "imgs": [
-      "assets/project/MY-HEALTH.png"
-    ]
-  },
-  {
-    "id": 7,
-    "title": "OCEANIX",
-    "cat": "UI / UX",
-    "desc": "Perancangan UI/UX sistem manajemen armada kapal untuk mengelola jadwal, data operasional, dan checklist keamanan guna mendukung efisiensi logistik maritim.",
-    "tags": "Manajemen Armada, Logistik Maritim, Jadwal Operasional, Checklist Keamanan, Sistem Digital",
-    "link": "https://www.figma.com/proto/HnUClYB0mJMxzWB4CvUNwM/POLIBATAM-%22OCEANIX%22?node-id=285-1093&t=XfYQPQWM0Jhs9jnV-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1",
-    "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama Teman 1 dan Teman 2 menggunakan Figma.",
-    "imgs": [
-      "assets/project/OCEANIX.png"
-    ]
-  }
-],
+    {
+      "id": 1,
+      "title": "Aplikasi BestSupply",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi marketplace B2B (Business-to-Business) yang menghubungkan petani, nelayan, dan peternak dengan UMKM untuk jual beli bahan pangan.",
+      "tags": "Marketplace B2B, Rantai Pasok Pangan, UI/UX Design",
+      "link": "https://www.figma.com/proto/OAKqxpN7qHfaJKkssJZfJL/Ayo-Gmeet?node-id=2-11353&p=f&t=xun27hjVSGMOvhCQ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A11353&show-proto-sidebar=1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/BestSupply.png"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Aplikasi EduCare",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi donasi digital untuk menyalurkan bantuan uang dan barang pendidikan ke sekolah-sekolah di daerah 3T secara mudah dan transparan.",
+      "tags": "Donasi Digital, Pendidikan, UI/UX Design",
+      "link": "https://www.figma.com/proto/HdhAzgnzsE5KzAVbOpmErK/UI-UX-UNSW?node-id=12-6&t=kJQf1OuaYnpGnAgH-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=413%3A353&show-proto-sidebar=1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/EduCare.png"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Aplikasi ADIKARA",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi edukasi budaya digital untuk membantu generasi muda mengenal dan melestarikan budaya lokal Indonesia melalui berbagai fitur interaktif.",
+      "tags": "Edukasi Budaya, Pelestarian Budaya, UI/UX Design",
+      "link": "https://www.figma.com/proto/CrDviTwKMwIckPex6B226h/UNJ-ESSAY-%22ADIKAR%20A%22?node-id=19-371&p=f&t=3arBbMPDiVDVR78k-1&scaling=contain&content-sca%20ling=fixed&page-id=0%3A1&starting-point-node-id=18%3A34&show-proto-sidebar=1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/ADIKARA.png"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Aplikasi CIVIC EDU",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi pembelajaran digital Pendidikan Kewarganegaraan untuk membantu siswa memahami nilai-nilai Pancasila, hak dan kewajiban warga negara, serta pembentukan karakter.",
+      "tags": "Pendidikan Kewarganegaraan, Pembelajaran Digital, UI/UX Design",
+      "link": "https://www.figma.com/proto/C73vovw6bBgqvElY1yuaIo/CIVIC?node-id=183-262&t=iPuyjCNCBOaeoJcz-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=197%3A235&show-proto-sidebar=1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/CIVIC-EDU.png"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Aplikasi LUNG CARE",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi kesehatan untuk memberikan edukasi kanker paru-paru, pemeriksaan risiko mandiri, dan layanan konsultasi dokter secara online.",
+      "tags": "Kesehatan Digital, Konsultasi Online, UI/UX Design",
+      "link": "https://www.figma.com/proto/Xj01xmMUY3jTpG7DlBN6YV/CAMPUR?node-id=162-116&t=pfuObQ3Lk39nZJ2e-1&scaling=scale-down&content-scaling=fixed&page-id=37%3A393&starting-point-node-id=37%3A396&show-proto-sidebar=1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/LUNG-CARE.png"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Aplikasi MY HEALTH",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi layanan kesehatan digital yang menyediakan konsultasi dokter online, pengambilan nomor antrean fasilitas kesehatan, serta layanan pembelian obat.",
+      "tags": "Kesehatan Digital, Layanan Medis, UI/UX Design",
+      "link": "https://www.figma.com/proto/1oKSJmMXoz67bX0x1IdLc1/MY-HEALTH?node-id=287-365&t=v4PDXN4Vn0xZ0xar-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=287%3A308",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/MY-HEALTH.png"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Aplikasi OCEANIX",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX sistem manajemen armada kapal untuk mengelola jadwal, data operasional, dan checklist keamanan guna mendukung efisiensi logistik maritim.",
+      "tags": "Manajemen Armada, Logistik Maritim, UI/UX Design",
+      "link": "https://www.figma.com/proto/HnUClYB0mJMxzWB4CvUNwM/POLIBATAM-%22OCEANIX%22?node-id=285-1093&t=XfYQPQWM0Jhs9jnV-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/OCEANIX.png"
+      ]
+    }
+  ],
+  "kerja": [
+    {
+      "id": 1,
+      "title": "Data Analyst (Dummy)",
+      "place": "Contoh Perusahaan Digital",
+      "period": "Januari - Juni 2026",
+      "desc": "Mengumpulkan, membersihkan, dan mengolah data menggunakan Python, Pandas, dan Microsoft Excel. Melakukan analisis data untuk menemukan pola dan informasi yang dapat digunakan sebagai bahan pengambilan keputusan. Membuat visualisasi serta dashboard interaktif menggunakan Power BI dan Looker Studio untuk menyajikan hasil analisis.",
+      "logo": "",
+      "imgs": []
+    },
+    {
+      "id": 2,
+      "title": "Data Visualization Specialist (Dummy)",
+      "place": "Contoh Startup Teknologi",
+      "period": "Juli - Desember 2026",
+      "desc": "Mengolah data operasional, menyusun laporan berkala, dan membuat dashboard visualisasi untuk memantau perkembangan kinerja. Menggunakan Microsoft Excel, Python, Pandas, dan Tableau dalam proses pengolahan serta penyajian data.",
+      "logo": "",
+      "imgs": []
+    }
+  ],
   "mag": [
     {
       "id": 1796305293805,
-      "title": "Magang Adminstrasi Umum",
+      "title": "Magang Administrasi Umum",
       "place": "Badan Riset dan Inovasi Daerah Kota Surabaya",
       "period": "Juli - Agustus 2026",
       "desc": "Membantu penyusunan Entity Relationship Diagram (ERD) dan Business Process Model and Notation (BPMN) untuk proyek Early Warning System (EWS) Cabai dan Bahan Pokok Penting, membantu penyusunan Kerangka Acuan Kerja (KAK) untuk berbagai proyek BRIDA Surabaya, serta mengelola data, dokumen administrasi, dokumentasi kebutuhan sistem, dan laporan kegiatan.",
