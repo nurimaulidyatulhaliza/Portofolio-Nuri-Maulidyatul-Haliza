@@ -1,3 +1,4 @@
+
 {
   "profile": {
     "name": "Nuri Maulidyatul Haliza",
@@ -55,13 +56,31 @@
       "title": "Magang Adminstrasi Umum",
       "place": "Badan Riset dan Inovasi Daerah Kota Surabaya",
       "period": "Juli - Agustus 2026",
-      "desc": "",
+      "desc": "Membantu penyusunan Entity Relationship Diagram (ERD) dan Business Process Model and Notation (BPMN) untuk proyek Early Warning System (EWS) Cabai dan Bahan Pokok Penting, membantu penyusunan Kerangka Acuan Kerja (KAK) untuk berbagai proyek BRIDA Surabaya, serta mengelola data, dokumen administrasi, dokumentasi kebutuhan sistem, dan laporan kegiatan.",
       "logo": "assets/pengalaman magang/logo_brida_surabaya.png",
       "imgs": [
         "assets/pengalaman magang/dokumentasi_magang_brida (1).jpg",
         "assets/pengalaman magang/dokumentasi_magang_brida (2).jpg",
         "assets/pengalaman magang/dokumentasi_magang_brida (3).jpg"
       ]
+    },
+    {
+      "id": 2,
+      "title": "Magang Mandiri (Graphic Designer)",
+      "place": "ICA Course & Mentorica.id (WFH)",
+      "period": "Maret - Juli 2026",
+      "desc": "Mendesain konten feed Instagram untuk kebutuhan promosi SNBT serta mengembangkan visual yang menarik untuk mendukung engagement dan branding media sosial menggunakan Canva dan Figma.",
+      "logo": "",
+      "imgs": []
+    },
+    {
+      "id": 3,
+      "title": "Magang Mandiri (Graphic Designer)",
+      "place": "Growise HUB (WFH)",
+      "period": "Sekarang",
+      "desc": "Mendesain konten visual berupa poster, infografis, dan feed Instagram untuk kebutuhan promosi serta mengembangkan desain yang komunikatif untuk mendukung penyampaian informasi perusahaan menggunakan Canva dan Figma.",
+      "logo": "",
+      "imgs": []
     }
   ],
   "edu": [
@@ -82,31 +101,66 @@
       "imgs": []
     }
   ],
-
-
-  "org": 
-  [{
-    "id": 1,
-    "title": "Anggota Volunteer Aktif Divisi Equipment",
-    "place": "Yayasan Swayanaka Regional Surabaya",
-    "period": "Sekarang",
-    "desc": "Mendukung penyelenggaraan kegiatan sosial bagi anak-anak penderita kanker, anak disabilitas, dan anak kurang mampu melalui penyediaan serta penataan perlengkapan, sekaligus terlibat dalam program Peduli Pendidikan Swayanaka dengan mengajar anak-anak kurang mampu di Makam Rangkah Surabaya setiap hari Jumat.",
-    "logo": "assets/pengalaman volunteer/logo_swayanaka.jpg",
-    "imgs": [
-     
-    ]},
-  {"id": 2,
-    "title": "Panitia ACTION – Sie Kesekretariatan",
-    "place": "Himpunan Mahasiswa Sains Data Universitas Negeri Surabaya",
-    "period": "2025",
-    "desc": "Terlibat dalam penyelenggaraan kompetisi Data Science tingkat nasional yang mencakup Data Mining, Infografis, dan UI/UX. Bertanggung jawab mengelola administrasi, surat-menyurat, serta dokumen kepanitiaan, sekaligus mendukung operasional acara yang diikuti sekitar 50 tim atau 150 peserta dari berbagai daerah di Indonesia.",
-    "logo": "",
-    "imgs": [
-      "assets/pengalaman organisasi/Sertikat Panitia Action.jpg",
-      "assets/pengalaman organisasi/dokumentasi_action (2).JPG",
-      "assets/pengalaman organisasi/dokumentasi_action (1).JPG"
-    ]}],
-  
+  "org": [
+    {
+      "id": 1,
+      "title": "Anggota Volunteer Aktif Divisi Equipment",
+      "place": "Yayasan Swayanaka Regional Surabaya",
+      "period": "Sekarang",
+      "desc": "Mendukung penyelenggaraan kegiatan sosial bagi anak-anak penderita kanker, anak disabilitas, dan anak kurang mampu melalui penyediaan serta penataan perlengkapan, sekaligus terlibat dalam program Peduli Pendidikan Swayanaka dengan mengajar anak-anak kurang mampu di Makam Rangkah Surabaya setiap hari Jumat.",
+      "logo": "assets/pengalaman volunteer/logo_swayanaka.jpg",
+      "imgs": []
+    },
+    {
+      "id": 2,
+      "title": "Panitia ACTION – Sie Kesekretariatan",
+      "place": "Himpunan Mahasiswa Sains Data Universitas Negeri Surabaya",
+      "period": "2025",
+      "desc": "Terlibat dalam penyelenggaraan kompetisi Data Science tingkat nasional yang mencakup Data Mining, Infografis, dan UI/UX. Bertanggung jawab mengelola administrasi, surat-menyurat, dokumen kepanitiaan, serta mendukung operasional acara yang diikuti sekitar 50 tim atau 150 peserta dari berbagai daerah di Indonesia.",
+      "logo": "",
+      "imgs": [
+        "assets/pengalaman organisasi/Sertikat Panitia Action.jpg",
+        "assets/pengalaman organisasi/dokumentasi_action (2).JPG",
+        "assets/pengalaman organisasi/dokumentasi_action (1).JPG"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Wakil Koordinator Official Store – National Creativity Competition (NCC)",
+      "place": "",
+      "period": "2023 - 2024",
+      "desc": "Mengelola merchandise dan pemesanan souvenir untuk peserta serta tamu undangan, mendukung operasional official store dalam kompetisi tingkat nasional dengan sekitar 1.000 pendaftar dan 30 finalis, serta bertanggung jawab atas pencatatan dan distribusi merchandise selama rangkaian acara berlangsung.",
+      "logo": "",
+      "imgs": []
+    },
+    {
+      "id": 4,
+      "title": "Anggota Dokumentasi",
+      "place": "Asrama Sulaiman Bilqis",
+      "period": "2023 - 2024",
+      "desc": "Bertanggung jawab mengambil foto dan mendokumentasikan berbagai kegiatan asrama serta mengelola arsip dokumentasi untuk kebutuhan publikasi dan laporan kegiatan.",
+      "logo": "",
+      "imgs": []
+    },
+    {
+      "id": 5,
+      "title": "Penanggung Jawab Souvenir Angkatan",
+      "place": "Asrama Sulaiman Bilqis",
+      "period": "2023 - 2024",
+      "desc": "Mengelola perencanaan dan distribusi souvenir wisuda untuk 340 peserta, berkoordinasi dengan vendor terkait desain dan produksi souvenir, serta memastikan pembagian souvenir berjalan tertib dan tepat waktu.",
+      "logo": "",
+      "imgs": []
+    },
+    {
+      "id": 6,
+      "title": "Koordinator Kesehatan",
+      "place": "Asrama Sulaiman Bilqis",
+      "period": "2023 - 2024",
+      "desc": "Mendampingi dan mengantarkan anggota asrama yang sakit ke fasilitas kesehatan serta mengelola persediaan obat-obatan dasar untuk memenuhi kebutuhan kesehatan anggota asrama.",
+      "logo": "",
+      "imgs": []
+    }
+  ],
   "vol": [
     {
       "id": 1796719579670,
@@ -114,7 +168,7 @@
       "place": "DP3APPKB Pemerintah Kota Surabaya – PUSPAGA Goes To School with WEPOSE x Karang Taruna (Kartar) Surabaya",
       "logo": "",
       "period": "4 - 6 Februari 2026",
-      "desc": "Mengikuti Training of Trainer (ToT) dalam program Bright Future Shield terkait layanan konsultasi dan konseling keluarga tingkat Kota Surabaya. Terlibat dalam sosialisasi pencegahan bullying dan edukasi internet sehat di tiga sekolah (TK, SD, dan SMP) dengan menyampaikan materi secara komunikatif sesuai jenjang usia. Berkolaborasi dalam program yang menjangkau ratusan siswa di Kota Surabaya.",
+      "desc": "Mengikuti Training of Trainer (ToT) dalam program Bright Future Shield terkait layanan konsultasi dan konseling keluarga tingkat Kota Surabaya, serta melakukan sosialisasi pencegahan bullying dan edukasi internet sehat di tiga sekolah (TK, SD, dan SMP) dengan menyampaikan materi secara komunikatif sesuai jenjang usia dalam program yang melibatkan sekitar 150 sekolah.",
       "imgs": [
         "assets/pengalaman volunteer/Sertifikat Volunteer Walikota Surabaya.jpg",
         "assets/pengalaman volunteer/dokumentasi_wepose (1).jpg",
@@ -123,11 +177,21 @@
       ]
     },
     {
-      "id": 1,
-      "title": "Anggota Swayanankakkaka",
-      "place": "Nama Komunitas",
-      "period": "2023",
-      "desc": "Mengajar dasar komputer untuk anak-anak sekolah dasar.",
+      "id": 2,
+      "title": "Volunteer – Mugs of Meaning: Expressing Love Through Art",
+      "place": "Voluntiiran Surabaya",
+      "period": "24 Mei 2025",
+      "desc": "Mendampingi anak-anak panti asuhan dalam kegiatan melukis cangkir sebagai bentuk ekspresi diri, membantu menciptakan suasana yang menyenangkan dan suportif, serta membangun empati, komunikasi, dan kerja sama melalui kegiatan sosial berbasis seni.",
+      "logo": "",
+      "imgs": []
+    },
+    {
+      "id": 3,
+      "title": "Volunteer – Rooted in Action: Hari Bumi",
+      "place": "Voluntiiran Surabaya",
+      "period": "20 April 2025",
+      "desc": "Berpartisipasi dalam kegiatan penanaman mangrove dan bersih-bersih pesisir di Surabaya sebagai bentuk dukungan terhadap kampanye kepedulian lingkungan, khususnya pelestarian ekosistem pesisir.",
+      "logo": "",
       "imgs": []
     }
   ],
