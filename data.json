@@ -125,7 +125,30 @@
       "imgs": [
         "assets/project/SmartLearning.png"
       ]
+    },
+     {
+      "id": 10,
+      "title": "Waspada Zoonosis",
+      "cat": "Infografis",
+      "desc": "",
+      "tags": "",
+      "link": "",
+      "imgs": [
+        "assets/project/Waspada Zoonosis.png"
+      ]
+    },
+     {
+      "id": 11,
+      "title": "Keamanan Data Adalah Prioritas",
+      "cat": "Infografis",
+      "desc": "",
+      "tags": "",
+      "link": "",
+      "imgs": [
+        "assets/project/Keamanan Data Adalah Prioritas.png"
+      ]
     }
+    
   ],
 
   "work": [
