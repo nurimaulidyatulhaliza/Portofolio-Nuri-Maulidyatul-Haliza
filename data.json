@@ -4,7 +4,7 @@
     "name": "Nuri Maulidyatul Haliza",
     "role": "Mahasiswa Semester 5",
     "desc": "Mahasiswa Sains Data yang tertarik pada Data Analysis, Data Visualization, dan UI/UX Design.",
-    "about": "Mahasiswa Semester 5 Program Studi Sains Data Universitas Negeri Surabaya yang memiliki ketertarikan pada bidang pengolahan data, analisis data, visualisasi data, desain UI/UX, serta kegiatan volunteer dan organisasi. Senang mencoba hal-hal baru dan memiliki motto hidup, “Setidaknya saya pernah mencoba daripada tidak sama sekali, dari kegagalan itu saya bisa belajar lebih baik lagi.” Memiliki pengalaman dalam koordinasi tim, administrasi kegiatan, komunikasi, serta pengelolaan kebutuhan acara melalui berbagai kegiatan organisasi dan volunteer. Terbiasa bekerja sama dalam tim, bertanggung jawab, adaptif, dan mampu mengelola waktu dengan baik.",
+    "about": "Mahasiswa Semester 5 Program Studi Sains Data Universitas Negeri Surabaya yang memiliki ketertarikan pada bidang pengolahan data, analisis data, visualisasi data, desain UI/UX, serta kegiatan volunteer dan organisasi. Senang mencoba hal-hal baru dan memiliki motto hidup, Setidaknya saya pernah mencoba daripada tidak sama sekali, dari kegagalan itu saya bisa belajar lebih baik lagi. Memiliki pengalaman dalam koordinasi tim, administrasi kegiatan, komunikasi, serta pengelolaan kebutuhan acara melalui berbagai kegiatan organisasi dan volunteer. Terbiasa bekerja sama dalam tim, bertanggung jawab, adaptif, dan mampu mengelola waktu dengan baik.",
     "skills": "Microsoft Excel, Python, Pandas, Power BI, Tableau, Looker Studio, Figma, Canva, Google Colab, VS Code",
     "cv": "cv.pdf",
     "photo": "assets/foto_profile.jpg",
@@ -49,7 +49,7 @@
       "cat": "UI / UX",
       "desc": "Perancangan UI/UX aplikasi edukasi budaya digital untuk membantu generasi muda mengenal dan melestarikan budaya lokal Indonesia melalui berbagai fitur interaktif.",
       "tags": "Edukasi Budaya, Pelestarian Budaya",
-      "link": "https://www.figma.com/proto/CrDviTwKMwIckPex6B226h/UNJ-ESSAY-%22ADIKAR%20A%22?node-id=19-371&p=f&t=3arBbMPDiVDVR78k-1&scaling=contain&content-sca%20ling=fixed&page-id=0%3A1&starting-point-node-id=18%3A34&show-proto-sidebar=1",
+      "link": "https://www.figma.com/proto/CrDviTwKMwIckPex6B226h/UNJ-ESSAY-%22ADIKAR%20A%22?node-id=19-371&p=f&t=3arBbMPDiVDVR78k-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=18%3A34&show-proto-sidebar=1",
       "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
       "imgs": [
         "assets/project/ADIKARA.png"
@@ -103,8 +103,7 @@
         "assets/project/OCEANIX.png"
       ]
     },
-
- {
+    {
       "id": 8,
       "title": "Infografis Digital Health Revolution",
       "cat": "Infografis",
@@ -121,7 +120,7 @@
       "cat": "Infografis",
       "desc": "",
       "tags": "",
-      "link": "https://drive.google.com/file/d/1IgvTXM7vEbUCgQYEukC5kBVwkEgYKDcf/view?usp=drive_link",
+      "link": "",
       "imgs": [
         "assets/project/Smart-Learning.png"
       ]
