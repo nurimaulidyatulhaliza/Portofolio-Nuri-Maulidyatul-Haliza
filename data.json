@@ -1,0 +1,147 @@
+{
+  "profile": {
+    "name": "Nuri Maulidyatul Haliza",
+    "role": "Mahasiswa Semester 5",
+    "desc": "haloooooooooo",
+    "about": "Mahasiswa Semester 5 Program Studi Sains Data Universitas Negeri Surabaya yang memiliki ketertarikan pada kegiatan volunteer, kepanitiaan, dan pengembangan diri. Senang mencoba hal-hal baru dan memiliki Motto Hidup “Setidaknya saya pernah mencoba daripada tidak sama sekali, dari kegagalan itu saya bisa belajar lebih baik lagi” Memiliki pengalaman dalam koordinasi tim, administrasi kegiatan, komunikasi, serta pengelolaan kebutuhan acara melalui berbagai kegiatan organisasi dan volunteer. Terbiasa bekerja sama dalam tim, bertanggung jawab, adaptif, dan mampu mengelola waktu dengan baik.",
+    "skills": "Figma, Canva, Looker Studio",
+    "cv": "cv.pdf",
+    "photo": "assets/profile/foto-profil-1.jpg",
+    "email": "nurimh12@gmail.com",
+    "wa": "6282142412072",
+    "linkedin": "https://linkedin.com/in/nurimaulidyatulhaliza",
+    "github": "https://github.com/nurimaulidyatulhaliza",
+    "instagram": "https://instagram.com/lizatul",
+    "linkedinLabel": "",
+    "githubLabel": "",
+    "instagramLabel": "",
+    "waLabel": ""
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "Aplikasi Manajemen Tugas",
+      "cat": "UI / UX",
+      "desc": "Aplikasi to-do dengan label, tenggat, dan mode kolaborasi.",
+      "tags": "React, Firebase",
+      "link": "#",
+      "detail": "Jelaskan masalah yang dipecahkan, peran Anda, dan hasilnya.",
+      "imgs": []
+    },
+    {
+      "id": 2,
+      "title": "Infografis Data Kampus",
+      "cat": "Infografis",
+      "desc": "Visualisasi data statistik kampus dalam bentuk infografis.",
+      "tags": "Figma, User Research",
+      "link": "#",
+      "detail": "Jelaskan proses riset, wireframe, hingga hasil uji coba.",
+      "imgs": []
+    },
+    {
+      "id": 3,
+      "title": "Identitas Visual Toko Lokal",
+      "cat": "Design",
+      "desc": "Logo, warna, dan materi cetak untuk UMKM.",
+      "tags": "HTML, CSS, JS",
+      "link": "#",
+      "detail": "Jelaskan kebutuhan klien dan hasil akhirnya.",
+      "imgs": []
+    }
+  ],
+  "mag": [
+    {
+      "id": 1796305293805,
+      "title": "Magang Adminstrasi Umum",
+      "place": "Badan Riset dan Inovasi Daerah Kota Surabaya",
+      "period": "Juli - Agustus 2026",
+      "desc": "",
+      "logo": "",
+      "imgs": [
+        "assets/pengalaman-magang/mag-1-1-1.jpg",
+        "assets/pengalaman-magang/mag-1-2-2.jpg",
+        "assets/pengalaman-magang/mag-1-3-3.jpg"
+      ]
+    }
+  ],
+  "edu": [
+    {
+      "id": 1796305140367,
+      "title": "S1 Sains Data (Semester 5)",
+      "place": "Universitas Negeri Surabaya",
+      "period": "2024 - 2028",
+      "desc": "",
+      "imgs": []
+    },
+    {
+      "id": 1,
+      "title": "SMA / IPA",
+      "place": "SMA Darul Ulum 1 Unggulan Peterongan Jombang",
+      "period": "2021-2024",
+      "desc": "",
+      "imgs": []
+    }
+  ],
+  "org": [
+    {
+      "id": 1,
+      "title": "Panitia ACTION – Sie Kesekretariatan",
+      "place": "Himpunan Mahasiswa Sains Data Universitas Negeri Surabaya",
+      "period": "2023",
+      "desc": "Terlibat dalam penyelenggaraan kompetisi Data Science tingkat nasional yang mencakup Data Mining, Infografis, dan UI/UX. Bertanggung jawab mengelola administrasi, surat-menyurat, serta dokumen kepanitiaan, sekaligus mendukung operasional acara yang diikuti sekitar 50 tim atau 150 peserta dari berbagai daerah di Indonesia.",
+      "logo": "",
+      "imgs": [
+        "assets/organisasi/org-1-1-1.jpg",
+        "assets/organisasi/org-1-2-2.jpg",
+        "assets/organisasi/org-1-3-3.jpg"
+      ]
+    }
+  ],
+  "vol": [
+    {
+      "id": 1796719579670,
+      "title": "Volunteer Selama 3 Hari",
+      "place": "DP3APPKB Pemerintah Kota Surabaya – PUSPAGA Goes To School with WEPOSE x Karang Taruna (Kartar) Surabaya",
+      "logo": "aa",
+      "period": "4 - 6 Februari 2026",
+      "desc": "Mengikuti Training of Trainer (ToT) dalam program Bright Future Shield terkait layanan konsultasi dan konseling keluarga tingkat Kota Surabaya. Terlibat dalam sosialisasi pencegahan bullying dan edukasi internet sehat di tiga sekolah (TK, SD, dan SMP) dengan menyampaikan materi secara komunikatif sesuai jenjang usia. Berkolaborasi dalam program yang menjangkau ratusan siswa di Kota Surabaya.",
+      "imgs": [
+        "assets/volunteer/vol-1-1-1.jpg",
+        "assets/volunteer/vol-1-2-2.jpg",
+        "assets/volunteer/vol-1-3-3.jpg",
+        "assets/volunteer/vol-1-4-4.jpg"
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Relawan Pengajar",
+      "place": "Nama Komunitas",
+      "period": "2023",
+      "desc": "Mengajar dasar komputer untuk anak-anak sekolah dasar.",
+      "imgs": []
+    }
+  ],
+  "prestasi": [
+    {
+      "id": 1796719962468,
+      "title": "Juara 1 Dashboard",
+      "place": "Institut Teknologi Sumatera (ITERA)",
+      "logo": "",
+      "period": "2026",
+      "desc": "",
+      "imgs": []
+    },
+    {
+      "id": 1796718078654,
+      "title": "Juara 2 Lomba Infografis Tingkat Nasional (Kategori Mahasiswa) Tahun 2026",
+      "place": "Jurusan Teknologi Laboratorium Medis, Poltekkes Kemenkes Denpasar dalam rangka Pekan JAK Peduli XI",
+      "logo": "",
+      "period": "2026",
+      "desc": "Membuat infografis bertema edukasi kesehatan digital yang membahas peran media sosial dalam meningkatkan literasi kesehatan masyarakat. Kegiatan ini dikerjakan secara kolaboratif dalam tim yang beranggotakan tiga orang, yaitu Mutiara Nur Fadhilatun Ni'mah, Kevin Foreman Hutahaean, dan Nuri Maulidyatul Haliza. Melalui karya tersebut, tim berhasil meraih Juara 2 Tingkat Nasional pada Pekan JAK Peduli XI yang diselenggarakan oleh Poltekkes Kemenkes Denpasar (2026).",
+      "imgs": [
+        "assets/prestasi/prestasi-2-1-1.jpg",
+        "assets/prestasi/prestasi-2-2-2.jpg"
+      ]
+    }
+  ]
+}
