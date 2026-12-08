@@ -1,0 +1,93 @@
+{
+  "profile": {
+    "name": "NURI MAULIDYATUL HALIZA",
+    "role": "Frontend Developer",
+    "desc": "Saya membangun antarmuka web yang cepat, mudah dipakai, dan nyaman dilihat.\nSaat ini terbuka untuk proyek freelance dan kolaborasi.",
+    "about": "Tulis ringkasan profil profesional Anda di sini: latar belakang, fokus keahlian, dan nilai yang Anda bawa ke setiap proyek.",
+    "skills": "HTML, CSS, JavaScript, React, Tailwind CSS, Figma, Git",
+    "cv": "cv.pdf",
+    "photo": "",
+    "email": "email@contoh.com",
+    "wa": "6281234567890",
+    "linkedin": "https://linkedin.com/in/username",
+    "github": "https://github.com/username",
+    "instagram": "https://instagram.com/username"
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "Aplikasi Manajemen Tugas",
+      "cat": "UI / UX",
+      "desc": "Aplikasi to-do dengan label, tenggat, dan mode kolaborasi.",
+      "tags": "React, Firebase",
+      "imgs": [],
+      "link": "#",
+      "detail": "Jelaskan masalah yang dipecahkan, peran Anda, dan hasilnya."
+    },
+    {
+      "id": 2,
+      "title": "Infografis Data Kampus",
+      "cat": "Infografis",
+      "desc": "Visualisasi data statistik kampus dalam bentuk infografis.",
+      "tags": "Figma, User Research",
+      "imgs": [],
+      "link": "#",
+      "detail": "Jelaskan proses riset, wireframe, hingga hasil uji coba."
+    },
+    {
+      "id": 3,
+      "title": "Identitas Visual Toko Lokal",
+      "cat": "Design",
+      "desc": "Logo, warna, dan materi cetak untuk UMKM.",
+      "tags": "HTML, CSS, JS",
+      "imgs": [],
+      "link": "#",
+      "detail": "Jelaskan kebutuhan klien dan hasil akhirnya."
+    }
+  ],
+  "mag": [
+    {
+      "id": 1,
+      "title": "Magang UI/UX Designer",
+      "place": "Nama Perusahaan",
+      "period": "Jun – Agu 2023",
+      "logo": "",
+      "imgs": [],
+      "desc": "Merancang wireframe dan prototipe fitur baru bersama tim produk."
+    }
+  ],
+  "edu": [
+    {
+      "id": 1,
+      "title": "S1 Teknik Informatika",
+      "place": "Nama Universitas",
+      "period": "2020 – 2024",
+      "logo": "",
+      "imgs": [],
+      "desc": "IPK 3.80. Fokus pada pengembangan web."
+    }
+  ],
+  "org": [
+    {
+      "id": 1,
+      "title": "Ketua Divisi Teknologi",
+      "place": "Nama Organisasi",
+      "period": "2022 – 2023",
+      "logo": "",
+      "imgs": [],
+      "desc": "Memimpin tim 8 orang membangun website organisasi."
+    }
+  ],
+  "vol": [
+    {
+      "id": 1,
+      "title": "Anggota Volunteer Divisi Equipment",
+      "place": "Swayanaka Regional Surabaya",
+      "period": "Januari 2026 - Sekarang",
+      "logo": "",
+      "imgs": [],
+      "desc": "Mengajar dasar komputer untuk anak-anak sekolah dasar.",
+      "img": ""
+    }
+  ]
+}
