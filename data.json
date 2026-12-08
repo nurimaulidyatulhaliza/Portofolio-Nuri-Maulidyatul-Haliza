@@ -1,1 +1,341 @@
-{"profile": {"name": "Nuri Maulidyatul Haliza", "role": "Mahasiswa Semester 5", "desc": "Mahasiswa Sains Data yang tertarik pada Data Analysis, Data Visualization, dan UI/UX Design.", "about": "Mahasiswa Semester 5 Program Studi Sains Data Universitas Negeri Surabaya yang memiliki ketertarikan pada bidang pengolahan data, analisis data, visualisasi data, desain UI/UX, serta kegiatan volunteer dan organisasi. Senang mencoba hal-hal baru dan memiliki motto hidup, Setidaknya saya pernah mencoba daripada tidak sama sekali, dari kegagalan itu saya bisa belajar lebih baik lagi. Memiliki pengalaman dalam koordinasi tim, administrasi kegiatan, komunikasi, serta pengelolaan kebutuhan acara melalui berbagai kegiatan organisasi dan volunteer. Terbiasa bekerja sama dalam tim, bertanggung jawab, adaptif, dan mampu mengelola waktu dengan baik.", "skills": "Microsoft Excel, Python, Pandas, Power BI, Tableau, Looker Studio, Figma, Canva, Google Colab, VS Code", "cv": "cv.pdf", "photo": "assets/foto_profile.jpg", "email": "nurimh12@gmail.com", "wa": "6282142412072", "linkedin": "https://linkedin.com/in/nurimaulidyatulhaliza", "github": "https://github.com/nurimaulidyatulhaliza", "instagram": "https://instagram.com/lizatul", "linkedinLabel": "", "githubLabel": "", "instagramLabel": "", "waLabel": ""}, "projects": [{"id": 1, "title": "Aplikasi BestSupply", "cat": "UI / UX", "desc": "Perancangan UI/UX aplikasi marketplace B2B (Business-to-Business) yang menghubungkan petani, nelayan, dan peternak dengan UMKM untuk jual beli bahan pangan.", "tags": "Marketplace B2B, Rantai Pasok Pangan", "link": "https://www.figma.com/proto/OAKqxpN7qHfaJKkssJZfJL/Ayo-Gmeet?node-id=2-11353&p=f&t=xun27hjVSGMOvhCQ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A11353&show-proto-sidebar=1", "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.", "imgs": ["assets/project/BestSupply.png"]}, {"id": 2, "title": "Aplikasi EduCare", "cat": "UI / UX", "desc": "Perancangan UI/UX aplikasi donasi digital untuk menyalurkan bantuan uang dan barang pendidikan ke sekolah-sekolah di daerah 3T secara mudah dan transparan.", "tags": "Donasi Digital, Pendidikan", "link": "https://www.figma.com/proto/HdhAzgnzsE5KzAVbOpmErK/UI-UX-UNSW?node-id=12-6&t=kJQf1OuaYnpGnAgH-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=413%3A353&show-proto-sidebar=1", "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.", "imgs": ["assets/project/EduCare.png"]}, {"id": 3, "title": "Aplikasi ADIKARA", "cat": "UI / UX", "desc": "Perancangan UI/UX aplikasi edukasi budaya digital untuk membantu generasi muda mengenal dan melestarikan budaya lokal Indonesia melalui berbagai fitur interaktif.", "tags": "Edukasi Budaya, Pelestarian Budaya", "link": "https://www.figma.com/proto/CrDviTwKMwIckPex6B226h/UNJ-ESSAY-%22ADIKAR%20A%22?node-id=19-371&p=f&t=3arBbMPDiVDVR78k-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=18%3A34&show-proto-sidebar=1", "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.", "imgs": ["assets/project/ADIKARA.png"]}, {"id": 4, "title": "Aplikasi CIVIC EDU", "cat": "UI / UX", "desc": "Perancangan UI/UX aplikasi pembelajaran digital Pendidikan Kewarganegaraan untuk membantu siswa memahami nilai-nilai Pancasila, hak dan kewajiban warga negara, serta pembentukan karakter.", "tags": "Pendidikan Kewarganegaraan, Pembelajaran Digital", "link": "https://www.figma.com/proto/C73vovw6bBgqvElY1yuaIo/CIVIC?node-id=183-262&t=iPuyjCNCBOaeoJcz-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=197%3A235&show-proto-sidebar=1", "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.", "imgs": ["assets/project/CIVIC-EDU.png"]}, {"id": 5, "title": "Aplikasi LUNG CARE", "cat": "UI / UX", "desc": "Perancangan UI/UX aplikasi kesehatan untuk memberikan edukasi kanker paru-paru, pemeriksaan risiko mandiri, dan layanan konsultasi dokter secara online.", "tags": "Kesehatan Digital, Konsultasi Online", "link": "https://www.figma.com/proto/Xj01xmMUY3jTpG7DlBN6YV/CAMPUR?node-id=162-116&t=pfuObQ3Lk39nZJ2e-1&scaling=scale-down&content-scaling=fixed&page-id=37%3A393&starting-point-node-id=37%3A396&show-proto-sidebar=1", "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.", "imgs": ["assets/project/LUNG-CARE.png"]}, {"id": 6, "title": "Aplikasi MY HEALTH", "cat": "UI / UX", "desc": "Perancangan UI/UX aplikasi layanan kesehatan digital yang menyediakan konsultasi dokter online, pengambilan nomor antrean fasilitas kesehatan, serta layanan pembelian obat.", "tags": "Kesehatan Digital, Layanan Medis", "link": "https://www.figma.com/proto/1oKSJmMXoz67bX0x1IdLc1/MY-HEALTH?node-id=287-365&t=v4PDXN4Vn0xZ0xar-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=287%3A308", "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.", "imgs": ["assets/project/MY-HEALTH.png"]}, {"id": 7, "title": "Aplikasi OCEANIX", "cat": "UI / UX", "desc": "Perancangan UI/UX sistem manajemen armada kapal untuk mengelola jadwal, data operasional, dan checklist keamanan guna mendukung efisiensi logistik maritim.", "tags": "Manajemen Armada, Logistik Maritim", "link": "https://www.figma.com/proto/HnUClYB0mJMxzWB4CvUNwM/POLIBATAM-%22OCEANIX%22?node-id=285-1093&t=XfYQPQWM0Jhs9jnV-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1", "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.", "imgs": ["assets/project/OCEANIX.png"]}, {"id": 8, "title": "Infografis Digital Health Revolution", "cat": "Infografis", "desc": "", "tags": "", "link": "https://drive.google.com/file/d/1IgvTXM7vEbUCgQYEukC5kBVwkEgYKDcf/view?usp=drive_link", "imgs": ["assets/project/Digital Health Revolution.png"]}, {"id": 9, "title": "Infografis Smart Learning", "cat": "Infografis", "desc": "", "tags": "", "link": "", "imgs": ["assets/project/SmartLearning.png"]}], "work": [{"id": 1, "title": "Data Analyst (Dummy)", "place": "Contoh Perusahaan Digital", "period": "Januari - Juni 2026", "desc": "Mengumpulkan, membersihkan, dan mengolah data menggunakan Python, Pandas, dan Microsoft Excel. Melakukan analisis data untuk menemukan pola dan informasi yang dapat digunakan sebagai bahan pengambilan keputusan. Membuat visualisasi serta dashboard interaktif menggunakan Power BI dan Looker Studio untuk menyajikan hasil analisis.", "logo": "", "imgs": []}, {"id": 2, "title": "Data Visualization Specialist (Dummy)", "place": "Contoh Startup Teknologi", "period": "Juli - Desember 2026", "desc": "Mengolah data operasional, menyusun laporan berkala, dan membuat dashboard visualisasi untuk memantau perkembangan kinerja. Menggunakan Microsoft Excel, Python, Pandas, dan Tableau dalam proses pengolahan serta penyajian data.", "logo": "", "imgs": []}], "mag": [{"id": 1796305293805, "title": "Magang Administrasi Umum", "place": "Badan Riset dan Inovasi Daerah Kota Surabaya", "period": "Juli - Agustus 2026", "desc": "Membantu penyusunan Entity Relationship Diagram (ERD) dan Business Process Model and Notation (BPMN) untuk proyek Early Warning System (EWS) Cabai dan Bahan Pokok Penting, membantu penyusunan Kerangka Acuan Kerja (KAK) untuk berbagai proyek BRIDA Surabaya, serta mengelola data, dokumen administrasi, dokumentasi kebutuhan sistem, dan laporan kegiatan.", "logo": "assets/pengalaman magang/logo_brida_surabaya.png", "imgs": ["assets/pengalaman magang/dokumentasi_magang_brida (1).jpg", "assets/pengalaman magang/dokumentasi_magang_brida (2).jpg", "assets/pengalaman magang/dokumentasi_magang_brida (3).jpg"]}, {"id": 2, "title": "Magang Mandiri (Graphic Designer)", "place": "ICA Course & Mentorica.id (WFH)", "period": "Maret - Juli 2026", "desc": "Mendesain konten feed Instagram untuk kebutuhan promosi SNBT serta mengembangkan visual yang menarik untuk mendukung engagement dan branding media sosial menggunakan Canva dan Figma.", "logo": "", "imgs": []}, {"id": 3, "title": "Magang Mandiri (Graphic Designer)", "place": "Growise HUB (WFH)", "period": "Sekarang", "desc": "Mendesain konten visual berupa poster, infografis, dan feed Instagram untuk kebutuhan promosi serta mengembangkan desain yang komunikatif untuk mendukung penyampaian informasi perusahaan menggunakan Canva dan Figma.", "logo": "", "imgs": []}], "edu": [{"id": 1796305140367, "title": "S1 Sains Data (Semester 5)", "place": "Universitas Negeri Surabaya", "period": "2024 - 2028", "desc": "", "imgs": []}, {"id": 1, "title": "SMA / IPA", "place": "SMA Darul Ulum 1 Unggulan Peterongan Jombang", "period": "2021-2024", "desc": "", "imgs": []}], "org": [{"id": 1, "title": "Anggota Volunteer Aktif Divisi Equipment", "place": "Yayasan Swayanaka Regional Surabaya", "period": "Sekarang", "desc": "Mendukung penyelenggaraan kegiatan sosial bagi anak-anak penderita kanker, anak disabilitas, dan anak kurang mampu melalui penyediaan serta penataan perlengkapan, sekaligus terlibat dalam program Peduli Pendidikan Swayanaka dengan mengajar anak-anak kurang mampu di Makam Rangkah Surabaya setiap hari Jumat.", "logo": "assets/pengalaman volunteer/logo_swayanaka.jpg", "imgs": []}, {"id": 2, "title": "Panitia ACTION – Sie Kesekretariatan", "place": "Himpunan Mahasiswa Sains Data Universitas Negeri Surabaya", "period": "2025", "desc": "Terlibat dalam penyelenggaraan kompetisi Data Science tingkat nasional yang mencakup Data Mining, Infografis, dan UI/UX. Bertanggung jawab mengelola administrasi, surat-menyurat, dokumen kepanitiaan, serta mendukung operasional acara yang diikuti sekitar 50 tim atau 150 peserta dari berbagai daerah di Indonesia.", "logo": "", "imgs": ["assets/pengalaman organisasi/Sertikat Panitia Action.jpg", "assets/pengalaman organisasi/dokumentasi_action (2).JPG", "assets/pengalaman organisasi/dokumentasi_action (1).JPG"]}, {"id": 3, "title": "Wakil Koordinator Official Store – National Creativity Competition (NCC)", "place": "", "period": "2023 - 2024", "desc": "Mengelola merchandise dan pemesanan souvenir untuk peserta serta tamu undangan, mendukung operasional official store dalam kompetisi tingkat nasional dengan sekitar 1.000 pendaftar dan 30 finalis, serta bertanggung jawab atas pencatatan dan distribusi merchandise selama rangkaian acara berlangsung.", "logo": "", "imgs": []}, {"id": 4, "title": "Anggota Dokumentasi", "place": "Asrama Sulaiman Bilqis", "period": "2023 - 2024", "desc": "Bertanggung jawab mengambil foto dan mendokumentasikan berbagai kegiatan asrama serta mengelola arsip dokumentasi untuk kebutuhan publikasi dan laporan kegiatan.", "logo": "", "imgs": []}, {"id": 5, "title": "Penanggung Jawab Souvenir Angkatan", "place": "Asrama Sulaiman Bilqis", "period": "2023 - 2024", "desc": "Mengelola perencanaan dan distribusi souvenir wisuda untuk 340 peserta, berkoordinasi dengan vendor terkait desain dan produksi souvenir, serta memastikan pembagian souvenir berjalan tertib dan tepat waktu.", "logo": "", "imgs": []}, {"id": 6, "title": "Koordinator Kesehatan", "place": "Asrama Sulaiman Bilqis", "period": "2023 - 2024", "desc": "Mendampingi dan mengantarkan anggota asrama yang sakit ke fasilitas kesehatan serta mengelola persediaan obat-obatan dasar untuk memenuhi kebutuhan kesehatan anggota asrama.", "logo": "", "imgs": []}], "vol": [{"id": 1796719579670, "title": "Volunteer Selama 3 Hari", "place": "DP3APPKB Pemerintah Kota Surabaya – PUSPAGA Goes To School with WEPOSE x Karang Taruna (Kartar) Surabaya", "logo": "", "period": "4 - 6 Februari 2026", "desc": "Mengikuti Training of Trainer (ToT) dalam program Bright Future Shield terkait layanan konsultasi dan konseling keluarga tingkat Kota Surabaya, serta melakukan sosialisasi pencegahan bullying dan edukasi internet sehat di tiga sekolah (TK, SD, dan SMP) dengan menyampaikan materi secara komunikatif sesuai jenjang usia dalam program yang melibatkan sekitar 150 sekolah.", "imgs": ["assets/pengalaman volunteer/Sertifikat Volunteer Walikota Surabaya.jpg", "assets/pengalaman volunteer/dokumentasi_wepose (1).jpg", "assets/pengalaman volunteer/dokumentasi_wepose (2).jpg", "assets/pengalaman volunteer/dokumentasi_wepose (4).jpg"]}, {"id": 2, "title": "Volunteer – Mugs of Meaning: Expressing Love Through Art", "place": "Voluntiiran Surabaya", "period": "24 Mei 2025", "desc": "Mendampingi anak-anak panti asuhan dalam kegiatan melukis cangkir sebagai bentuk ekspresi diri, membantu menciptakan suasana yang menyenangkan dan suportif, serta membangun empati, komunikasi, dan kerja sama melalui kegiatan sosial berbasis seni.", "logo": "", "imgs": []}, {"id": 3, "title": "Volunteer – Rooted in Action: Hari Bumi", "place": "Voluntiiran Surabaya", "period": "20 April 2025", "desc": "Berpartisipasi dalam kegiatan penanaman mangrove dan bersih-bersih pesisir di Surabaya sebagai bentuk dukungan terhadap kampanye kepedulian lingkungan, khususnya pelestarian ekosistem pesisir.", "logo": "", "imgs": []}], "prestasi": [{"id": 1796719962468, "title": "Juara 1 Dashboard", "place": "Institut Teknologi Sumatera (ITERA)", "logo": "", "period": "2026", "desc": "", "imgs": []}, {"id": 1796718078654, "title": "Juara 2 Lomba Infografis Tingkat Nasional (Kategori Mahasiswa) Tahun 2026", "place": "Jurusan Teknologi Laboratorium Medis, Poltekkes Kemenkes Denpasar dalam rangka Pekan JAK Peduli XI", "logo": "", "period": "2026", "desc": "Membuat infografis bertema edukasi kesehatan digital yang membahas peran media sosial dalam meningkatkan literasi kesehatan masyarakat. Kegiatan ini dikerjakan secara kolaboratif dalam tim yang beranggotakan tiga orang, yaitu Mutiara Nur Fadhilatun Ni'mah, Kevin Foreman Hutahaean, dan Nuri Maulidyatul Haliza. Melalui karya tersebut, tim berhasil meraih Juara 2 Tingkat Nasional pada Pekan JAK Peduli XI yang diselenggarakan oleh Poltekkes Kemenkes Denpasar (2026).", "imgs": ["assets/prestasi/Sertifikat Poltekkes Denpasar.png", "assets/prestasi/Digital Health Revolution.png"]}], "sertifikasi": [{"id": 1, "title": "Nama Sertifikat 1 (Dummy)", "place": "Contoh Penerbit Sertifikat", "period": "2025", "desc": "Keterangan singkat sertifikat. Ganti dengan isi sertifikat kamu.", "imgs": []}, {"id": 2, "title": "Nama Sertifikat 2 (Dummy)", "place": "Contoh Penerbit Sertifikat", "period": "2025", "desc": "Keterangan singkat sertifikat. Ganti dengan isi sertifikat kamu.", "imgs": []}, {"id": 3, "title": "Nama Sertifikat 3 (Dummy)", "place": "Contoh Penerbit Sertifikat", "period": "2026", "desc": "Keterangan singkat sertifikat. Ganti dengan isi sertifikat kamu.", "imgs": []}]}
+
+{
+  "profile": {
+    "name": "Nuri Maulidyatul Haliza",
+    "role": "Mahasiswa Semester 5",
+    "desc": "Mahasiswa Sains Data yang tertarik pada Data Analysis, Data Visualization, dan UI/UX Design.",
+    "about": "Mahasiswa Semester 5 Program Studi Sains Data Universitas Negeri Surabaya yang memiliki ketertarikan pada bidang pengolahan data, analisis data, visualisasi data, desain UI/UX, serta kegiatan volunteer dan organisasi. Senang mencoba hal-hal baru dan memiliki motto hidup, Setidaknya saya pernah mencoba daripada tidak sama sekali, dari kegagalan itu saya bisa belajar lebih baik lagi. Memiliki pengalaman dalam koordinasi tim, administrasi kegiatan, komunikasi, serta pengelolaan kebutuhan acara melalui berbagai kegiatan organisasi dan volunteer. Terbiasa bekerja sama dalam tim, bertanggung jawab, adaptif, dan mampu mengelola waktu dengan baik.",
+    "skills": "Microsoft Excel, Python, Pandas, Power BI, Tableau, Looker Studio, Figma, Canva, Google Colab, VS Code",
+    "cv": "cv.pdf",
+    "photo": "assets/foto_profile.jpg",
+    "email": "nurimh12@gmail.com",
+    "wa": "6282142412072",
+    "linkedin": "https://linkedin.com/in/nurimaulidyatulhaliza",
+    "github": "https://github.com/nurimaulidyatulhaliza",
+    "instagram": "https://instagram.com/lizatul",
+    "linkedinLabel": "",
+    "githubLabel": "",
+    "instagramLabel": "",
+    "waLabel": ""
+  },
+
+  "projects": [
+    {
+      "id": 1,
+      "title": "Aplikasi BestSupply",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi marketplace B2B (Business-to-Business) yang menghubungkan petani, nelayan, dan peternak dengan UMKM untuk jual beli bahan pangan.",
+      "tags": "Marketplace B2B, Rantai Pasok Pangan",
+      "link": "https://www.figma.com/proto/OAKqxpN7qHfaJKkssJZfJL/Ayo-Gmeet?node-id=2-11353&p=f&t=xun27hjVSGMOvhCQ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A11353&show-proto-sidebar=1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/BestSupply.png"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Aplikasi EduCare",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi donasi digital untuk menyalurkan bantuan uang dan barang pendidikan ke sekolah-sekolah di daerah 3T secara mudah dan transparan.",
+      "tags": "Donasi Digital, Pendidikan",
+      "link": "https://www.figma.com/proto/HdhAzgnzsE5KzAVbOpmErK/UI-UX-UNSW?node-id=12-6&t=kJQf1OuaYnpGnAgH-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=413%3A353&show-proto-sidebar=1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/EduCare.png"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Aplikasi ADIKARA",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi edukasi budaya digital untuk membantu generasi muda mengenal dan melestarikan budaya lokal Indonesia melalui berbagai fitur interaktif.",
+      "tags": "Edukasi Budaya, Pelestarian Budaya",
+      "link": "https://www.figma.com/proto/CrDviTwKMwIckPex6B226h/UNJ-ESSAY-%22ADIKAR%20A%22?node-id=19-371&p=f&t=3arBbMPDiVDVR78k-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=18%3A34&show-proto-sidebar=1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/ADIKARA.png"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Aplikasi CIVIC EDU",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi pembelajaran digital Pendidikan Kewarganegaraan untuk membantu siswa memahami nilai-nilai Pancasila, hak dan kewajiban warga negara, serta pembentukan karakter.",
+      "tags": "Pendidikan Kewarganegaraan, Pembelajaran Digital",
+      "link": "https://www.figma.com/proto/C73vovw6bBgqvElY1yuaIo/CIVIC?node-id=183-262&t=iPuyjCNCBOaeoJcz-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=197%3A235&show-proto-sidebar=1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/CIVIC-EDU.png"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Aplikasi LUNG CARE",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi kesehatan untuk memberikan edukasi kanker paru-paru, pemeriksaan risiko mandiri, dan layanan konsultasi dokter secara online.",
+      "tags": "Kesehatan Digital, Konsultasi Online",
+      "link": "https://www.figma.com/proto/Xj01xmMUY3jTpG7DlBN6YV/CAMPUR?node-id=162-116&t=pfuObQ3Lk39nZJ2e-1&scaling=scale-down&content-scaling=fixed&page-id=37%3A393&starting-point-node-id=37%3A396&show-proto-sidebar=1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/LUNG-CARE.png"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Aplikasi MY HEALTH",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX aplikasi layanan kesehatan digital yang menyediakan konsultasi dokter online, pengambilan nomor antrean fasilitas kesehatan, serta layanan pembelian obat.",
+      "tags": "Kesehatan Digital, Layanan Medis",
+      "link": "https://www.figma.com/proto/1oKSJmMXoz67bX0x1IdLc1/MY-HEALTH?node-id=287-365&t=v4PDXN4Vn0xZ0xar-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=287%3A308",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/MY-HEALTH.png"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Aplikasi OCEANIX",
+      "cat": "UI / UX",
+      "desc": "Perancangan UI/UX sistem manajemen armada kapal untuk mengelola jadwal, data operasional, dan checklist keamanan guna mendukung efisiensi logistik maritim.",
+      "tags": "Manajemen Armada, Logistik Maritim",
+      "link": "https://www.figma.com/proto/HnUClYB0mJMxzWB4CvUNwM/POLIBATAM-%22OCEANIX%22?node-id=285-1093&t=XfYQPQWM0Jhs9jnV-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1",
+      "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
+      "imgs": [
+        "assets/project/OCEANIX.png"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Infografis Digital Health Revolution",
+      "cat": "Infografis",
+      "desc": "",
+      "tags": "",
+      "link": "https://drive.google.com/file/d/1IgvTXM7vEbUCgQYEukC5kBVwkEgYKDcf/view?usp=drive_link",
+      "imgs": [
+        "assets/project/Digital Health Revolution.png"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Infografis Smart Learning",
+      "cat": "Infografis",
+      "desc": "",
+      "tags": "",
+      "link": "",
+      "imgs": [
+        "assets/project/SmartLearning.png"
+      ]
+    }
+  ],
+
+  "work": [
+ {
+  "id": 1,
+  "title": "Private Tutor",
+  "place": "Private Tutor (Part-time)",
+  "period": "September 2025 - Present",
+  "desc": "Mengajar mata pelajaran Matematika untuk siswa jenjang SMP. Membimbing 2 siswa SD kelas 3 dalam berbagai mata pelajaran, meliputi Matematika, IPA, Bahasa Inggris, serta membaca Al-Qur'an. Menyesuaikan metode pembelajaran dengan kebutuhan dan kemampuan masing-masing siswa untuk membantu meningkatkan pemahaman materi.",
+  "logo": "",
+  "imgs": []
+}],
+
+  "mag": [
+    {
+      "id": 1796305293805,
+      "title": "Magang Administrasi Umum",
+      "place": "Badan Riset dan Inovasi Daerah Kota Surabaya",
+      "period": "Juli - Agustus 2026",
+      "desc": "Membantu penyusunan Entity Relationship Diagram (ERD) dan Business Process Model and Notation (BPMN) untuk proyek Early Warning System (EWS) Cabai dan Bahan Pokok Penting, membantu penyusunan Kerangka Acuan Kerja (KAK) untuk berbagai proyek BRIDA Surabaya, serta mengelola data, dokumen administrasi, dokumentasi kebutuhan sistem, dan laporan kegiatan.",
+      "logo": "assets/pengalaman magang/logo_brida_surabaya.png",
+      "imgs": [
+        "assets/pengalaman magang/dokumentasi_magang_brida (1).jpg",
+        "assets/pengalaman magang/dokumentasi_magang_brida (2).jpg",
+        "assets/pengalaman magang/dokumentasi_magang_brida (3).jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Magang Mandiri (Graphic Designer)",
+      "place": "ICA Course & Mentorica.id (WFH)",
+      "period": "Maret - Juli 2026",
+      "desc": "Mendesain konten feed Instagram untuk kebutuhan promosi SNBT serta mengembangkan visual yang menarik untuk mendukung engagement dan branding media sosial menggunakan Canva dan Figma.",
+      "logo": "",
+      "imgs": []
+    },
+    {
+      "id": 3,
+      "title": "Magang Mandiri (Graphic Designer)",
+      "place": "Growise HUB (WFH)",
+      "period": "Sekarang",
+      "desc": "Mendesain konten visual berupa poster, infografis, dan feed Instagram untuk kebutuhan promosi serta mengembangkan desain yang komunikatif untuk mendukung penyampaian informasi perusahaan menggunakan Canva dan Figma.",
+      "logo": "",
+      "imgs": []
+    }
+  ],
+
+  "edu": [
+    {
+      "id": 1796305140367,
+      "title": "S1 Sains Data (Semester 5)",
+      "place": "Universitas Negeri Surabaya",
+      "period": "2024 - 2028",
+      "desc": "",
+      "imgs": []
+    },
+    {
+      "id": 1,
+      "title": "SMA / IPA",
+      "place": "SMA Darul Ulum 1 Unggulan Peterongan Jombang",
+      "period": "2021-2024",
+      "desc": "",
+      "imgs": []
+    }
+  ],
+
+  "org": [
+    {
+      "id": 1,
+      "title": "Anggota Volunteer Aktif Divisi Equipment",
+      "place": "Yayasan Swayanaka Regional Surabaya",
+      "period": "Sekarang",
+      "desc": "Mendukung penyelenggaraan kegiatan sosial bagi anak-anak penderita kanker, anak disabilitas, dan anak kurang mampu melalui penyediaan serta penataan perlengkapan, sekaligus terlibat dalam program Peduli Pendidikan Swayanaka dengan mengajar anak-anak kurang mampu di Makam Rangkah Surabaya setiap hari Jumat.",
+      "logo": "assets/pengalaman volunteer/logo_swayanaka.jpg",
+      "imgs": []
+    },
+    {
+      "id": 2,
+      "title": "Panitia ACTION – Sie Kesekretariatan",
+      "place": "Himpunan Mahasiswa Sains Data Universitas Negeri Surabaya",
+      "period": "2025",
+      "desc": "Terlibat dalam penyelenggaraan kompetisi Data Science tingkat nasional yang mencakup Data Mining, Infografis, dan UI/UX. Bertanggung jawab mengelola administrasi, surat-menyurat, dokumen kepanitiaan, serta mendukung operasional acara yang diikuti sekitar 50 tim atau 150 peserta dari berbagai daerah di Indonesia.",
+      "logo": "",
+      "imgs": [
+        "assets/pengalaman organisasi/Sertikat Panitia Action.jpg",
+        "assets/pengalaman organisasi/dokumentasi_action (2).JPG",
+        "assets/pengalaman organisasi/dokumentasi_action (1).JPG"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Wakil Koordinator Official Store – National Creativity Competition (NCC)",
+      "place": "",
+      "period": "2023 - 2024",
+      "desc": "Mengelola merchandise dan pemesanan souvenir untuk peserta serta tamu undangan, mendukung operasional official store dalam kompetisi tingkat nasional dengan sekitar 1.000 pendaftar dan 30 finalis, serta bertanggung jawab atas pencatatan dan distribusi merchandise selama rangkaian acara berlangsung.",
+      "logo": "",
+      "imgs": []
+    },
+    {
+      "id": 4,
+      "title": "Anggota Dokumentasi",
+      "place": "Asrama Sulaiman Bilqis",
+      "period": "2023 - 2024",
+      "desc": "Bertanggung jawab mengambil foto dan mendokumentasikan berbagai kegiatan asrama serta mengelola arsip dokumentasi untuk kebutuhan publikasi dan laporan kegiatan.",
+      "logo": "",
+      "imgs": []
+    },
+    {
+      "id": 5,
+      "title": "Penanggung Jawab Souvenir Angkatan",
+      "place": "Asrama Sulaiman Bilqis",
+      "period": "2023 - 2024",
+      "desc": "Mengelola perencanaan dan distribusi souvenir wisuda untuk 340 peserta, berkoordinasi dengan vendor terkait desain dan produksi souvenir, serta memastikan pembagian souvenir berjalan tertib dan tepat waktu.",
+      "logo": "",
+      "imgs": []
+    },
+    {
+      "id": 6,
+      "title": "Koordinator Kesehatan",
+      "place": "Asrama Sulaiman Bilqis",
+      "period": "2023 - 2024",
+      "desc": "Mendampingi dan mengantarkan anggota asrama yang sakit ke fasilitas kesehatan serta mengelola persediaan obat-obatan dasar untuk memenuhi kebutuhan kesehatan anggota asrama.",
+      "logo": "",
+      "imgs": []
+    }
+  ],
+
+  "vol": [
+    {
+      "id": 1796719579670,
+      "title": "Volunteer Selama 3 Hari",
+      "place": "DP3APPKB Pemerintah Kota Surabaya – PUSPAGA Goes To School with WEPOSE x Karang Taruna (Kartar) Surabaya",
+      "logo": "",
+      "period": "4 - 6 Februari 2026",
+      "desc": "Mengikuti Training of Trainer (ToT) dalam program Bright Future Shield terkait layanan konsultasi dan konseling keluarga tingkat Kota Surabaya, serta melakukan sosialisasi pencegahan bullying dan edukasi internet sehat di tiga sekolah (TK, SD, dan SMP) dengan menyampaikan materi secara komunikatif sesuai jenjang usia dalam program yang melibatkan sekitar 150 sekolah.",
+      "imgs": [
+        "assets/pengalaman volunteer/Sertifikat Volunteer Walikota Surabaya.jpg",
+        "assets/pengalaman volunteer/dokumentasi_wepose (1).jpg",
+        "assets/pengalaman volunteer/dokumentasi_wepose (2).jpg",
+        "assets/pengalaman volunteer/dokumentasi_wepose (4).jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Volunteer – Mugs of Meaning: Expressing Love Through Art",
+      "place": "Voluntiiran Surabaya",
+      "period": "24 Mei 2025",
+      "desc": "Mendampingi anak-anak panti asuhan dalam kegiatan melukis cangkir sebagai bentuk ekspresi diri, membantu menciptakan suasana yang menyenangkan dan suportif, serta membangun empati, komunikasi, dan kerja sama melalui kegiatan sosial berbasis seni.",
+      "logo": "",
+      "imgs": []
+    },
+    {
+      "id": 3,
+      "title": "Volunteer – Rooted in Action: Hari Bumi",
+      "place": "Voluntiiran Surabaya",
+      "period": "20 April 2025",
+      "desc": "Berpartisipasi dalam kegiatan penanaman mangrove dan bersih-bersih pesisir di Surabaya sebagai bentuk dukungan terhadap kampanye kepedulian lingkungan, khususnya pelestarian ekosistem pesisir.",
+      "logo": "",
+      "imgs": []
+    }
+  ],
+
+  "prestasi": [
+    {
+      "id": 1796719962468,
+      "title": "Juara 1 Dashboard",
+      "place": "Institut Teknologi Sumatera (ITERA)",
+      "logo": "",
+      "period": "2026",
+      "desc": "",
+      "imgs": []
+    },
+    {
+      "id": 1796718078654,
+      "title": "Juara 2 Lomba Infografis Tingkat Nasional (Kategori Mahasiswa) Tahun 2026",
+      "place": "Jurusan Teknologi Laboratorium Medis, Poltekkes Kemenkes Denpasar dalam rangka Pekan JAK Peduli XI",
+      "logo": "",
+      "period": "2026",
+      "desc": "Membuat infografis bertema edukasi kesehatan digital yang membahas peran media sosial dalam meningkatkan literasi kesehatan masyarakat. Kegiatan ini dikerjakan secara kolaboratif dalam tim yang beranggotakan tiga orang, yaitu Mutiara Nur Fadhilatun Ni'mah, Kevin Foreman Hutahaean, dan Nuri Maulidyatul Haliza. Melalui karya tersebut, tim berhasil meraih Juara 2 Tingkat Nasional pada Pekan JAK Peduli XI yang diselenggarakan oleh Poltekkes Kemenkes Denpasar (2026).",
+      "imgs": [
+        "assets/prestasi/Sertifikat Poltekkes Denpasar.png",
+        "assets/prestasi/Digital Health Revolution.png"
+      ]
+    }
+  ],
+
+  "sertifikasi": [
+    {
+      "id": 1,
+      "title": "Nama Sertifikat 1 (Dummy)",
+      "place": "Contoh Penerbit Sertifikat",
+      "period": "2025",
+      "desc": "Keterangan singkat sertifikat. Ganti dengan isi sertifikat kamu.",
+      "imgs": []
+    },
+    {
+      "id": 2,
+      "title": "Nama Sertifikat 2 (Dummy)",
+      "place": "Contoh Penerbit Sertifikat",
+      "period": "2025",
+      "desc": "Keterangan singkat sertifikat. Ganti dengan isi sertifikat kamu.",
+      "imgs": []
+    },
+    {
+      "id": 3,
+      "title": "Nama Sertifikat 3 (Dummy)",
+      "place": "Contoh Penerbit Sertifikat",
+      "period": "2026",
+      "desc": "Keterangan singkat sertifikat. Ganti dengan isi sertifikat kamu.",
+      "imgs": []
+    }
+  ]
+}
