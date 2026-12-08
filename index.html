@@ -133,7 +133,7 @@ body.admin #bar{display:flex}body.admin{padding-bottom:70px}
 <section id="magang"><div class="wrap"><h2>Pengalaman Magang</h2><p class="mut sub">Pengalaman magang dan praktik kerja yang pernah saya jalani.</p><div class="tl" id="mag"></div></div></section>
 <section id="organisasi" class="dark"><div class="wrap"><h2>Pengalaman Organisasi</h2><p class="mut sub">Peran dan kontribusi saya di organisasi.</p><div class="tl" id="org"></div></div></section>
 <section id="volunteer"><div class="wrap"><h2>Pengalaman Volunteer</h2><p class="mut sub">Kegiatan sukarela yang pernah saya ikuti.</p><div class="tl" id="vol"></div></div></section>
-<section id="prestasi" class="dark"><div class="wrap"><h2>Prestasi</h2><p class="mut sub">Penghargaan, pencapaian, dan kompetisi yang pernah saya raih.</p><div class="tl" id="prestasi"></div></div></section>
+<section id="prestasi" class="dark"><div class="wrap"><h2>Prestasi</h2><p class="mut sub">Penghargaan, pencapaian, dan kompetisi yang pernah saya raih.</p><div class="tl" id="prs"></div></div></section>
 
 <section id="kontak"><div class="wrap"><h2>Kontak</h2><p class="mut sub">Punya proyek atau ingin berkolaborasi? Kirim pesan kapan saja.</p>
 <div class="cbox"><div><div class="mut">Email</div><div class="mail" id="mail"></div>
@@ -213,7 +213,7 @@ function render(){const p=D.profile;['projects','edu','mag','org','vol','prestas
  $('#grid').innerHTML=ps.length?ps.map(({x,i})=>{const imgs=getImgs(x);return`<div class="card"><div class="card-cov"><img src="${esc(imgs[0])||ph(x.title,cols[i%4])}" alt="${esc(x.title)}" loading="lazy">${imgs.length>1?`<span class="cnt-badge">${imgs.length} Foto</span>`:''}</div><div class="b"><h3>${esc(x.title)}</h3><p>${esc(x.desc)}</p><div class="tags">${list(x.tags).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
  <div><button class="btn sm" onclick="detail(${i})">Lihat Detail / Demo</button></div>
  <div class="ed"><button onclick="editProj(${i})">Ubah</button><button class="x" onclick="del('projects',${i})">Hapus</button></div></div></div>`}).join(''):'<p class="empty">Belum ada project di kategori ini.</p>';
- ['edu','mag','org','vol','prestasi'].forEach(k=>$('#'+k).innerHTML=tlHtml(k));
+ [['edu','edu'],['mag','mag'],['org','org'],['vol','vol'],['prestasi','prs']].forEach(([k,id])=>$('#'+id).innerHTML=tlHtml(k));
  $('#mail').textContent=p.email;$('#mailto').href='mailto:'+p.email;
  const waD=String(p.wa||'').replace(/\D/g,'');
  const s=[[ICON.li,norm('li',p.linkedin),'LinkedIn',p.linkedinLabel||handle(p.linkedin)],[ICON.gh,norm('gh',p.github),'GitHub',p.githubLabel||handle(p.github)],[ICON.ig,norm('ig',p.instagram),'Instagram',p.instagramLabel||'@'+handle(p.instagram)],[ICON.wa,waD&&'https://wa.me/'+waD,'WhatsApp',p.waLabel||'+'+waD]];
@@ -312,4 +312,4 @@ function resetD(){if(confirm('Hapus semua perubahan di browser ini dan kembali k
  render();chk()})();
 </script>
 </body>
-</html> 
+</html>
