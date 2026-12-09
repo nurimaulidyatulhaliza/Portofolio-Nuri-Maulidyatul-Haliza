@@ -2,10 +2,9 @@
   "profile": {
     "name": "Nuri Maulidyatul Haliza",
     "role": "Mahasiswa Semester 5",
-    "desc": "Mahasiswa Sains Data yang tertarik pada Data Analysis, Data Visualization, dan UI/UX Design.",
-    "about": "Mahasiswa Semester 5 Program Studi Sains Data Universitas Negeri Surabaya yang memiliki ketertarikan pada bidang pengolahan data, analisis data, visualisasi data, desain UI/UX, serta kegiatan volunteer dan organisasi. Senang mencoba hal-hal baru dan memiliki motto hidup, Setidaknya saya pernah mencoba daripada tidak sama sekali, dari kegagalan itu saya bisa belajar lebih baik lagi. Memiliki pengalaman dalam koordinasi tim, administrasi kegiatan, komunikasi, serta pengelolaan kebutuhan acara melalui berbagai kegiatan organisasi dan volunteer. Terbiasa bekerja sama dalam tim, bertanggung jawab, adaptif, dan mampu mengelola waktu dengan baik.",
+    "about": "Mahasiswa Semester 5 Program Studi Sains Data Universitas Negeri Surabaya yang memiliki minat pada analisis dan visualisasi data, khususnya pembuatan dashboard interaktif menggunakan Excel, Power BI, Tableau, dan Looker Studio. Memiliki ketertarikan pada desain UI/UX dan pengembangan konten visual seperti infografis dan poster. Aktif dalam kegiatan organisasi dan volunteer. Mempunyai Motto "Setidaknya saya pernah mencoba daripada tidak sama sekali, dari kegagalan itu saya bisa belajar lebih baik lagi". ",
     "skills": "Microsoft Excel, Python, Pandas, Power BI, Tableau, Looker Studio, Figma, Canva, Google Colab, VS Code",
-    "cv": "cv.pdf",
+    "cv": "https://docs.google.com/document/d/1Kxc1ixfKcKiavQd0cHWLjgtqlYHdjtCvXb-xXEz--oI/edit?tab=t.0",
     "photo": "assets/foto_profile.jpg",
     "email": "nurimh12@gmail.com",
     "wa": "6282142412072",
@@ -227,7 +226,7 @@
   ],
   "mag": [
     {
-      "id": 1796305293805,
+      "id": 1,
       "title": "Magang Administrasi Umum",
       "place": "Badan Riset dan Inovasi Daerah Kota Surabaya",
       "period": "Juli - Agustus 2026",
@@ -260,7 +259,7 @@
   ],
   "edu": [
     {
-      "id": 1796305140367,
+      "id": 1,
       "title": "S1 Sains Data (Semester 5)",
       "place": "Universitas Negeri Surabaya",
       "period": "2024 - 2028",
@@ -268,7 +267,7 @@
       "imgs": []
     },
     {
-      "id": 1,
+      "id": 2,
       "title": "SMA / IPA",
       "place": "SMA Darul Ulum 1 Unggulan Peterongan Jombang",
       "period": "2021-2024",
