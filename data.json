@@ -205,11 +205,21 @@
       "title": "Infografis Hari Kartini",
       "cat": "Infografis",
       "desc": "Infografis bertema Hari Kartini.",
-      "tags": "Hari Kartini, Infografis",
-      "link": "https://www.canva.com/design/DAGkoLQqQJ0/m-dTUXk86MiNknUZhubfkA/edit",
-      "previewLink": "https://drive.google.com/file/d/1idjnpypH4oJNZwsggRmOmXDYp75GurHs/view?usp=drive_link",
+      "tags": " ",
+      "link": "https://drive.google.com/file/d/1idjnpypH4oJNZwsggRmOmXDYp75GurHs/view?usp=drive_link",
       "imgs": [
         "assets/project/Hari Kartini.png"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Dashboard Kriminalitas Provinsi di Indonesia",
+      "cat": "Dashboard",
+      "desc": "",
+      "tags": " ",
+      "link": "https://public.tableau.com/app/profile/nuri.maulidyatul.haliza3575/viz/PERBANDINGANKRIMINALITASANTARPROVINSIDIINDONESIAFAKTORDANSOLUSI/Dashboard",
+      "imgs": [
+        "assets/project/Dashboard Kriminalitas Indonesia.png"
       ]
     }
   ],
