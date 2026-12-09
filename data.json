@@ -22,84 +22,84 @@
       "id": 1,
       "title": "Aplikasi BestSupply",
       "cat": "UI / UX",
-      "desc": "Perancangan UI/UX aplikasi marketplace B2B (Business-to-Business) yang menghubungkan petani, nelayan, dan peternak dengan UMKM untuk jual beli bahan pangan.",
+      "desc": "BestSupply menghubungkan produsen pangan dengan UMKM melalui platform distribusi digital terintegrasi.",
       "tags": "Marketplace B2B, Rantai Pasok Pangan",
       "link": "https://www.figma.com/proto/OAKqxpN7qHfaJKkssJZfJL/Ayo-Gmeet?node-id=2-11353&p=f&t=xun27hjVSGMOvhCQ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A11353&show-proto-sidebar=1",
       "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
       "imgs": [
-        "assets/project/BestSupply.png"
+        "assets/project/BestSupply.jpg"
       ]
     },
     {
       "id": 2,
       "title": "Aplikasi EduCare",
       "cat": "UI / UX",
-      "desc": "Perancangan UI/UX aplikasi donasi digital untuk menyalurkan bantuan uang dan barang pendidikan ke sekolah-sekolah di daerah 3T secara mudah dan transparan.",
+      "desc": "EduCare menghubungkan donatur dengan sekolah 3T melalui platform donasi pendidikan digital.",
       "tags": "Donasi Digital, Pendidikan",
       "link": "https://www.figma.com/proto/HdhAzgnzsE5KzAVbOpmErK/UI-UX-UNSW?node-id=12-6&t=kJQf1OuaYnpGnAgH-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=413%3A353&show-proto-sidebar=1",
       "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
       "imgs": [
-        "assets/project/EduCare.png"
+        "assets/project/Educare.jpg"
       ]
     },
     {
       "id": 3,
       "title": "Aplikasi ADIKARA",
       "cat": "UI / UX",
-      "desc": "Perancangan UI/UX aplikasi edukasi budaya digital untuk membantu generasi muda mengenal dan melestarikan budaya lokal Indonesia melalui berbagai fitur interaktif.",
+      "desc": "Adikara mengenalkan dan melestarikan budaya lokal Indonesia melalui edukasi digital interaktif.",
       "tags": "Edukasi Budaya, Pelestarian Budaya",
       "link": "https://www.figma.com/proto/CrDviTwKMwIckPex6B226h/UNJ-ESSAY-%22ADIKAR%20A%22?node-id=19-371&p=f&t=3arBbMPDiVDVR78k-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=18%3A34&show-proto-sidebar=1",
       "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
       "imgs": [
-        "assets/project/ADIKARA.png"
+        "assets/project/Adikara.jpg"
       ]
     },
     {
       "id": 4,
       "title": "Aplikasi CIVIC EDU",
       "cat": "UI / UX",
-      "desc": "Perancangan UI/UX aplikasi pembelajaran digital Pendidikan Kewarganegaraan untuk membantu siswa memahami nilai-nilai Pancasila, hak dan kewajiban warga negara, serta pembentukan karakter.",
+      "desc": "CIVIC meningkatkan pemahaman kewarganegaraan siswa melalui pembelajaran digital interaktif.",
       "tags": "Pendidikan Kewarganegaraan, Pembelajaran Digital",
       "link": "https://www.figma.com/proto/C73vovw6bBgqvElY1yuaIo/CIVIC?node-id=183-262&t=iPuyjCNCBOaeoJcz-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=197%3A235&show-proto-sidebar=1",
       "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
       "imgs": [
-        "assets/project/CIVIC-EDU.png"
+        "assets/project/Civic edu.jpg"
       ]
     },
     {
       "id": 5,
       "title": "Aplikasi LUNG CARE",
       "cat": "UI / UX",
-      "desc": "Perancangan UI/UX aplikasi kesehatan untuk memberikan edukasi kanker paru-paru, pemeriksaan risiko mandiri, dan layanan konsultasi dokter secara online.",
+      "desc": "Lung Care menyediakan edukasi, deteksi risiko, dan konsultasi kanker paru-paru digital.",
       "tags": "Kesehatan Digital, Konsultasi Online",
       "link": "https://www.figma.com/proto/Xj01xmMUY3jTpG7DlBN6YV/CAMPUR?node-id=162-116&t=pfuObQ3Lk39nZJ2e-1&scaling=scale-down&content-scaling=fixed&page-id=37%3A393&starting-point-node-id=37%3A396&show-proto-sidebar=1",
       "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
       "imgs": [
-        "assets/project/LUNG-CARE.png"
+        "assets/project/Lungcare.jpg"
       ]
     },
     {
       "id": 6,
       "title": "Aplikasi MY HEALTH",
       "cat": "UI / UX",
-      "desc": "Perancangan UI/UX aplikasi layanan kesehatan digital yang menyediakan konsultasi dokter online, pengambilan nomor antrean fasilitas kesehatan, serta layanan pembelian obat.",
+      "desc": "My Health mengintegrasikan konsultasi dokter, antrean fasilitas kesehatan, dan layanan obat digital.",
       "tags": "Kesehatan Digital, Layanan Medis",
       "link": "https://www.figma.com/proto/1oKSJmMXoz67bX0x1IdLc1/MY-HEALTH?node-id=287-365&t=v4PDXN4Vn0xZ0xar-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=287%3A308",
       "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
       "imgs": [
-        "assets/project/MY-HEALTH.png"
+        "assets/project/MyHealth.jpg"
       ]
     },
     {
       "id": 7,
       "title": "Aplikasi OCEANIX",
       "cat": "UI / UX",
-      "desc": "Perancangan UI/UX sistem manajemen armada kapal untuk mengelola jadwal, data operasional, dan checklist keamanan guna mendukung efisiensi logistik maritim.",
+      "desc": "Oceanix mengelola armada kapal melalui sistem operasional dan keamanan maritim terintegrasi.",
       "tags": "Manajemen Armada, Logistik Maritim",
       "link": "https://www.figma.com/proto/HnUClYB0mJMxzWB4CvUNwM/POLIBATAM-%22OCEANIX%22?node-id=285-1093&t=XfYQPQWM0Jhs9jnV-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1",
       "detail": "Perancangan desain UI/UX dilakukan secara berkelompok bersama anggota tim menggunakan Figma.",
       "imgs": [
-        "assets/project/OCEANIX.png"
+        "assets/project/Oceanix.jpg"
       ]
     },
     {
@@ -199,6 +199,18 @@
       "link": "https://datastudio.google.com/u/0/reporting/3e32a333-1e4f-4b1a-bfe2-1b429c63ba43",
       "imgs": [
         "assets/project/Penjualan Data Fashion Tahun 2017.jpg"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Infografis Hari Kartini",
+      "cat": "Infografis",
+      "desc": "Infografis bertema Hari Kartini.",
+      "tags": "Hari Kartini, Infografis",
+      "link": "https://www.canva.com/design/DAGkoLQqQJ0/m-dTUXk86MiNknUZhubfkA/edit",
+      "previewLink": "https://drive.google.com/file/d/1idjnpypH4oJNZwsggRmOmXDYp75GurHs/view?usp=drive_link",
+      "imgs": [
+        "assets/project/Hari Kartini.jpg"
       ]
     }
   ],
