@@ -210,7 +210,7 @@
       "link": "https://www.canva.com/design/DAGkoLQqQJ0/m-dTUXk86MiNknUZhubfkA/edit",
       "previewLink": "https://drive.google.com/file/d/1idjnpypH4oJNZwsggRmOmXDYp75GurHs/view?usp=drive_link",
       "imgs": [
-        "assets/project/Hari Kartini.png"
+        "assets/project/Hari Kartini.jpg"
       ]
     }
   ],
@@ -373,20 +373,23 @@
   "prestasi": [
     {
       "id": 1796719962468,
-      "title": "Juara 1 Dashboard",
-      "place": "Institut Teknologi Sumatera (ITERA)",
+      "title": "Juara 1 Lomba Dashboard Interaktif Tingkat Nasional",
+      "place": "Himpunan Mahasiswa Sains Data, Institut Teknologi Sumatera",
       "logo": "",
       "period": "2026",
-      "desc": "",
-      "imgs": []
+      "desc": "Kegiatan ini dikerjakan secara kolaboratif dalam tim yang beranggotakan tiga orang, yaitu Mutiara Nur Fadhilatun Ni'mah, Kevin Foreman Hutahaean, dan Nuri Maulidyatul Haliza.",
+      "imgs": [
+        "assets/prestasi/sertifikat_juara 1.jpg",
+        "assets/project/Digital Health Revolution.png"
+      ]
     },
     {
       "id": 1796718078654,
-      "title": "Juara 2 Lomba Infografis Tingkat Nasional (Kategori Mahasiswa) Tahun 2026",
-      "place": "Jurusan Teknologi Laboratorium Medis, Poltekkes Kemenkes Denpasar dalam rangka Pekan JAK Peduli XI",
+      "title": "Juara 2 Lomba Infografis Tingkat Nasional",
+      "place": "Jurusan Teknologi Laboratorium Medis, Poltekkes Kemenkes Denpasar",
       "logo": "",
       "period": "2026",
-      "desc": "Membuat infografis bertema edukasi kesehatan digital yang membahas peran media sosial dalam meningkatkan literasi kesehatan masyarakat. Kegiatan ini dikerjakan secara kolaboratif dalam tim yang beranggotakan tiga orang, yaitu Mutiara Nur Fadhilatun Ni'mah, Kevin Foreman Hutahaean, dan Nuri Maulidyatul Haliza. Melalui karya tersebut, tim berhasil meraih Juara 2 Tingkat Nasional pada Pekan JAK Peduli XI yang diselenggarakan oleh Poltekkes Kemenkes Denpasar (2026).",
+      "desc": "Kegiatan ini dikerjakan secara kolaboratif dalam tim yang beranggotakan tiga orang, yaitu Mutiara Nur Fadhilatun Ni'mah, Kevin Foreman Hutahaean, dan Nuri Maulidyatul Haliza.",
       "imgs": [
         "assets/prestasi/Sertifikat Poltekkes Denpasar.png",
         "assets/prestasi/Digital Health Revolution.png"
