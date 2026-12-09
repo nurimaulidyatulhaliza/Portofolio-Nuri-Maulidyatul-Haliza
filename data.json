@@ -1,4 +1,3 @@
-
 {
   "profile": {
     "name": "Nuri Maulidyatul Haliza",
@@ -18,7 +17,6 @@
     "instagramLabel": "",
     "waLabel": ""
   },
-
   "projects": [
     {
       "id": 1,
@@ -126,7 +124,7 @@
         "assets/project/SmartLearning.png"
       ]
     },
-     {
+    {
       "id": 10,
       "title": "Waspada Zoonosis",
       "cat": "Infografis",
@@ -137,7 +135,7 @@
         "assets/project/Waspada Zoonosis.png"
       ]
     },
-     {
+    {
       "id": 11,
       "title": "Keamanan Data Adalah Prioritas",
       "cat": "Infografis",
@@ -147,21 +145,74 @@
       "imgs": [
         "assets/project/Keamanan Data Adalah Prioritas.png"
       ]
+    },
+    {
+      "id": 12,
+      "title": "Dashboard Sumatera Data Nexus",
+      "cat": "Dashboard",
+      "desc": "",
+      "tags": "",
+      "link": "https://datastudio.google.com/u/0/reporting/bb031394-da3c-49e0-975d-29890f42bce8/page/jlsCG",
+      "imgs": [
+        "assets/project/Sumatera Data Nexus.jpg"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Infografis Polusi Udara DKI Jakarta",
+      "cat": "Infografis",
+      "desc": "",
+      "tags": "",
+      "link": "https://drive.google.com/file/d/13Uadn_AGFTihYtG9CLjcPJngoiIbp38s/view?usp=sharing",
+      "imgs": [
+        "assets/project/Polusi Udara DKI Jakarta.png"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Infografis Indikator Kemiskinan",
+      "cat": "Infografis",
+      "desc": "",
+      "tags": "",
+      "link": "https://drive.google.com/file/d/1lT30siVb5TNIHTAoFEa8QLlMmi14U78f/view?usp=drive_link",
+      "imgs": [
+        "assets/project/Indikator Kemiskinan.png"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Infografis Investasi Dini",
+      "cat": "Infografis",
+      "desc": "",
+      "tags": "",
+      "link": "https://drive.google.com/file/d/1HyzwVz-hye-mNRF3UyrezecbYknpoeoN/view?usp=drive_link",
+      "imgs": [
+        "assets/project/Investasi Dini.png"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Dashboard Penjualan Data Fashion Tahun 2017",
+      "cat": "Dashboard",
+      "desc": "",
+      "tags": "",
+      "link": "https://datastudio.google.com/u/0/reporting/3e32a333-1e4f-4b1a-bfe2-1b429c63ba43",
+      "imgs": [
+        "assets/project/Penjualan Data Fashion Tahun 2017.jpg"
+      ]
     }
-    
   ],
-
   "work": [
- {
-  "id": 1,
-  "title": "Private Tutor",
-  "place": "Private Tutor (Part-time)",
-  "period": "September 2025 - Present",
-  "desc": "Mengajar mata pelajaran Matematika untuk siswa jenjang SMP. Membimbing 2 siswa SD kelas 3 dalam berbagai mata pelajaran, meliputi Matematika, IPA, Bahasa Inggris, serta membaca Al-Qur'an. Menyesuaikan metode pembelajaran dengan kebutuhan dan kemampuan masing-masing siswa untuk membantu meningkatkan pemahaman materi.",
-  "logo": "",
-  "imgs": []
-}],
-
+    {
+      "id": 1,
+      "title": "Private Tutor",
+      "place": "Private Tutor (Part-time)",
+      "period": "September 2025 - Present",
+      "desc": "Mengajar mata pelajaran Matematika untuk siswa jenjang SMP. Membimbing 2 siswa SD kelas 3 dalam berbagai mata pelajaran, meliputi Matematika, IPA, Bahasa Inggris, serta membaca Al-Qur'an. Menyesuaikan metode pembelajaran dengan kebutuhan dan kemampuan masing-masing siswa untuk membantu meningkatkan pemahaman materi.",
+      "logo": "",
+      "imgs": []
+    }
+  ],
   "mag": [
     {
       "id": 1796305293805,
@@ -195,7 +246,6 @@
       "imgs": []
     }
   ],
-
   "edu": [
     {
       "id": 1796305140367,
@@ -214,7 +264,6 @@
       "imgs": []
     }
   ],
-
   "org": [
     {
       "id": 1,
@@ -275,7 +324,6 @@
       "imgs": []
     }
   ],
-
   "vol": [
     {
       "id": 1796719579670,
@@ -310,7 +358,6 @@
       "imgs": []
     }
   ],
-
   "prestasi": [
     {
       "id": 1796719962468,
@@ -334,7 +381,6 @@
       ]
     }
   ],
-
   "sertifikasi": [
     {
       "id": 1,
